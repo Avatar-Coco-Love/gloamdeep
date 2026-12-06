@@ -178,10 +178,15 @@ const LAMPEATER = { mirror: false, rows: [
   '', '', '', '', '', '', '.....kkkkkk.....', '...kk233332kk...', '..k2233jj3322k..', '.k22pp3333pp22k.',
   '.k222333333222k.', 'k21222kkkk22212k', 'k11222k11k22211k', 'k111222kk222111k', '.k1k11k11k11k1k.', '..k.kk.kk.kk.k..'] };
 const LAMPEATER_COLOURS = { 1: '#1d1729', 2: '#2c2340', 3: '#43375f' };
+// § gloam pearl: look A of the 3.05 mock-up (D-1028), a bead of the Lampeater's deep violet gloam,
+// the unusual things' violet (P, j) sliding over its top, one pink glint of its eyes; its colours
+const GLOAM_PEARL = { mirror: false, rows: [
+  '', '', '', '', '', '', '', '......kkkk......', '.....k3PP3k.....', '....k23Pj32k....', '....k2j33322k...',
+  '....k22p2221k...', '....k122221k....', '.....k1111k.....', '......kkkk......'] };
 
 export {
   RAT, GLOAMLING, LAMPMOTH, FLASK_MIMIC, SCORPION, CAVE_SPIDER, SPIDER_SILK, BAT, BAT_WING,
   BAT_FANG, BAT_GUANO, MOLE, MOLE_MOUND, MOLE_FUR, MOLE_CLAW, SNAPCAP, SNAPCAP_GILL, HERB_MIMIC,
   BONE_RAT, BONE_PILE, OIL_TICK, TICK_SHELL, OIL_BLADDER, RAT_BONE, MIMIC_LEAF, SCORPION_COLOURS, BUNNY, BUNNY_FUR, SKULKER_CRAB, CRAB_SHELL,
-  RIM_LURKER, LURKER_CLAW, FUR_BEDROLL, BEDROLL_LAID, LAMPEATER, LAMPEATER_COLOURS,
+  RIM_LURKER, LURKER_CLAW, FUR_BEDROLL, BEDROLL_LAID, LAMPEATER, LAMPEATER_COLOURS, GLOAM_PEARL,
 };

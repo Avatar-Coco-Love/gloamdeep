@@ -11,7 +11,7 @@ import { formOf } from './tiles.js';
 import { get } from './registry.js';
 import { guardWakes } from './relic.js';
 import { say } from './lines.js';
-import { enemyAt, hitEnemy, rings, sinks, skinned, DROP_CHANCE, RARE_CHANCE } from './enemies.js';
+import { enemyAt, hitEnemy, rings, sinks, skinned, suresOf, DROP_CHANCE, RARE_CHANCE } from './enemies.js';
 import { dropOf, boonHit, healOf, rareChance } from './boon.js';
 import { rng, seedFor } from './rng.js';
 import { lightAt, openSide } from './lights.js';
@@ -241,7 +241,7 @@ function strike(state, foe, damage) {
 function dropFrom(state, foe, entry) {
   if (foe.ash) return state.items; // one from a snuffed bowl drops nothing (D-949)
   const r = rng(seedFor(state.seed ^ state.turn, foe.x * 64 + foe.y + 4096));
-  const ids = [entry.sure, entry.drops && r() < dropOf(state, DROP_CHANCE) && entry.drops, entry.rare && r() < rareChance(state, RARE_CHANCE) && entry.rare].filter(Boolean);
+  const ids = [...suresOf(entry), entry.drops && r() < dropOf(state, DROP_CHANCE) && entry.drops, entry.rare && r() < rareChance(state, RARE_CHANCE) && entry.rare].filter(Boolean);
   const at = spread(state, foe.x, foe.y, ids.length, 'stack');
   return [...state.items, ...ids.map((id, i) => ({ id, ...at[i] }))];
 }

@@ -81,3 +81,4 @@ line here (D-741). Each audit moves the lines into the right sections.
   to a ready roadmap step, approving the pile and asking only about
   gameplay and story made it lighter (D-1026).
 - A step with no data yet went quicker when Claude counted first (the experience on depths 2 to 7) and offered options built on the count (D-1027).
+- Drafts with pixel mock-ups and the build of their first step fit one conversation when the picks were all the recommended ones (D-1028).

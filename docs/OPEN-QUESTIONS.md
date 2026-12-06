@@ -26,7 +26,8 @@ Still open: each material's look (all eight are D-474 to D-476) and the
 recipes it goes into (Mimic Glass's first is D-477, Rat Tail's D-484), at each one's own
 step; a new mechanic, its own step. Also the herb mimic's and the bone
 rat's rare ones, as creatures from depth 3 down (D-453, D-549, D-551). The
-Lampeater's trophy waits for these, the first of all trophies (D-954).
+Lampeater's material is the Gloam Pearl, its trophy the Lampeater Jar, the
+first of all trophies (D-954, D-1028).
 
 **Q-063 · The start-up screens** (before 1.0, D-377)
 The owner wants the game to load like other games: a maker's name, then
