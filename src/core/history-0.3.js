@@ -6,6 +6,10 @@
 // tools/release.js once a newer version is in (D-982); stage 0.2's are in history-0.2.js and its split
 // files.
 export const HISTORY_03 = [
+  { v: '0.3.463', date: '2026-12-06', title: 'The hero at the Lampeater\'s door', lines: [
+    "The Lampeater has 20 hearts, not 12, tuned for a hero who reaches it as a steady explorer: LV 7, 8 hearts, a Spear, a Shell Vest and the Bladder Tank. Such a hero wins about 7 fights in 10, in about 46 turns.",
+    "Decisions: D-1027. D-993 moved to the archive, word for word.",
+  ] },
   { v: '0.3.462', date: '2026-11-28', title: 'A lighter restart', lines: [
     "A lighter restart, nothing in the game changed. The next step is the hero at the Lampeater's door. Claude's earlier drafts are approved as they stand, and from now on Claude picks the small things (words, colours, looks, timings) and asks only about gameplay and story.",
     "Decisions: D-1026. D-1019 and D-1023 moved to the archive, word for word.",

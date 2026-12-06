@@ -2,6 +2,8 @@
 
 Entries moved out of `docs/PROGRESS.md`, newest first.
 
+- **2026-11-22, 0.3.460, The spark freed.** D-1024.
+  Playtest: https://claude.ai/artifact/Bvzj8SgnX39WxSHJEmWxSE; map preview: https://claude.ai/artifact/3p2avYEVwkrdf5mFh2SQMQ
 - **2026-11-22, 0.3.459, The locket says what it does.** D-1023.
   Playtest: https://claude.ai/artifact/CJKHQCHqDzVhRCLRjV2hSW
 - **2026-11-21, 0.3.458, The waystone trip.** Violet sparks carry the

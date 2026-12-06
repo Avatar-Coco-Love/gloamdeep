@@ -18,25 +18,27 @@ test('it starts in the arena\'s way in, the Lampeater whole and the braziers col
   assert.equal(s.place, arenaPlace(3));
   const start = placeFor(s.place, 3).start;
   assert.deepEqual(s.hero, { x: start.x, y: start.y + 1 }); // the first step up seals it (D-958)
-  assert.equal(boss(s).health ?? get('lampeater').health, 12);
+  assert.equal(boss(s).health ?? get('lampeater').health, 20);
   assert.equal(count(s, 'brazier'), 4);
   assert.equal(count(s, 'brazierLit'), 0);
 });
 
 test('each build carries its kit, hearts full', () => {
   const lean = bench(newJourney(1), 'lean'), mid = bench(newJourney(1), 'middling'), strong = bench(newJourney(1), 'strong');
-  assert.deepEqual([lean.health, mid.health, strong.health], [5, 7, 10]);
+  assert.deepEqual([lean.health, mid.health, strong.health], [5, 8, 10]);
   assert.deepEqual([lean.held, mid.held, strong.held], ['knife', 'spear', 'wardenFist']);
-  assert.deepEqual(mid.worn, { armour: ['ratVest'] });
+  assert.deepEqual(mid.worn, { armour: ['shellVest'] });
+  assert.deepEqual(mid.parts, { tank: 'bladderTank' }); // the draft target at its door (D-1027)
   assert.deepEqual(mid.bag, [{ id: 'flask', n: 3 }, { id: 'mendingDraught', n: 1 }]);
-  assert.equal(mid.oil, 1);
+  assert.equal(mid.oil, get('bladderTank').part.holds); // a full Bladder Tank
+  assert.equal(lean.oil, 1);
   assert.equal(mid.lit, true);
   assert.deepEqual(Object.keys(BUILDS), ['lean', 'middling', 'strong']);
 });
 
-test('at half it is on 6 hearts with 3 braziers lit, its first phase counted done (D-978)', () => {
+test('at half it is on 10 hearts with 3 braziers lit, its first phase counted done (D-978)', () => {
   const s = bench(newJourney(2), 'lean', true);
-  assert.equal(boss(s).health, 6);
+  assert.equal(boss(s).health, 10);
   assert.equal(boss(s).phase, 1);
   assert.equal(count(s, 'brazierLit'), 3);
 });

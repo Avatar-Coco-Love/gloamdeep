@@ -58,16 +58,16 @@ test('in play, waiting turns: it breathes, and the brazier goes cold on the thir
 });
 
 test('above 2/3 of its hearts it never breathes', () => {
-  const s = step(inHall({ health: 9 }));
+  const s = step(inHall({ health: 14 }));
   assert.ok(!s.enemies[0].breath && !s.enemies[0].owes);
 });
 
-test('each phase owes one snuff, once: at 8 hearts, then at 4; at half, nothing more', () => {
-  let s = step(inHall({ health: 8, caught: true }));
+test('each phase owes one snuff, once: at 13 hearts, then at 6; at half, nothing more', () => {
+  let s = step(inHall({ health: 13, caught: true }));
   assert.equal(s.enemies[0].phase, 1); assert.equal(s.enemies[0].owes, 1);
-  s = step({ ...s, enemies: s.enemies.map((e) => ({ ...e, health: 6, owes: 0 })) });
+  s = step({ ...s, enemies: s.enemies.map((e) => ({ ...e, health: 10, owes: 0 })) });
   assert.equal(s.enemies[0].owes, 0, 'half its hearts is no phase now');
-  s = step({ ...s, enemies: s.enemies.map((e) => ({ ...e, health: 4 })) });
+  s = step({ ...s, enemies: s.enemies.map((e) => ({ ...e, health: 6 })) });
   assert.equal(s.enemies[0].phase, 2); assert.equal(s.enemies[0].owes, 1);
 });
 
@@ -88,7 +88,7 @@ test('free with no brazier lit, the phase is spent: it only calls', () => {
 });
 
 test('caught with none lit, it still owes, till it is free', () => {
-  const s = step({ ...inHall({ health: 8, caught: true }), room: makeRoom(hall.map((r) => r.split(L).join(C))) });
+  const s = step({ ...inHall({ health: 13, caught: true }), room: makeRoom(hall.map((r) => r.split(L).join(C))) });
   assert.equal(s.enemies[0].owes, 1);
 });
 
