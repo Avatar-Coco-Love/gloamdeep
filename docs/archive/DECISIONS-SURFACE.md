@@ -2295,7 +2295,7 @@ Bestiary count; it acts from the next turn; it never leaves the arena;
 the gloamling's own sounds; the Lampeater's Bestiary line adds "Gloamlings
 crawl from the braziers it snuffs."
 
-**D-950 · 2026-11-16 · The Lampeater on 12 hearts, for now** (the owner's
+**D-950 · 2026-11-16 · The Lampeater on 12 hearts, for now** Superseded by D-1027 (2026-12-06): 20 hearts. (the owner's
 pick, recommended; answers part of Q-111; changes D-939's step 3's 8
 hearts, D-947's half and D-948's At half) The Lampeater has 12 hearts,
 not 8; its bite stays 2, its pin 2 turns, its drink as it was (offered
@@ -3165,3 +3165,17 @@ after "You set the locket on the shelf.", too long for the strip; a
 follow-up line on the next move, a new system). Claude's calls: the look
 line without "if you fall", which doesn't fit the strip. D-1018 moves to
 `archive/DECISIONS-SURFACE.md`, word for word.
+
+**D-993 · 2026-11-18 · Four open questions settled** (the owner's picks)
+A picked duskstar never grows back on a waystone's ring, as boulders
+(answers Q-103; offered too: leave it). Claude's plan for special
+creatures' stories is approved: the lore pages tell the past, the
+Bestiary page what it is now, the guide and people rumours of where it
+is; bosses get all three and every reward, wanderers rumours, a Bestiary
+page, a Feat and perhaps a relic, rare named ones a Bestiary page, a
+Feat and a trophy (part of Q-083; offered too: everything for all;
+later). Play data is kept on the device, with a dev button to save it,
+and near 1.0 also sent if the player opts in, with a privacy note
+(answers Q-052, the owner's own answer). Half and Automatic light are
+measured again at the next audit, then the owner chooses (Q-069;
+offered too: drop them; make Half do more).

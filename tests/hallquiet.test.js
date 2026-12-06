@@ -47,7 +47,7 @@ test('the whole way up: the warning, the quiet, the seal and the cutscene; beate
     s = walkUp(s);
     assert.equal(s.place, arenaPlace(seed));
     assert.equal(quietHere(s), true);
-    assert.equal(s.enemies.find((e) => e.id === 'lampeater').health, 6); // at half, kept while it waited
+    assert.equal(s.enemies.find((e) => e.id === 'lampeater').health, 10); // at half, kept while it waited
     s = step(s, 'up');
     assert.equal(s.events.find((e) => e.type === 'seal')?.first, true);
     const won = { ...s, enemies: s.enemies.filter((e) => e.id !== 'lampeater') };

@@ -14,10 +14,10 @@ import { view } from '../src/render/screen.js';
 const boss = (s) => s.enemies.find((e) => e.id === 'lampeater');
 const inGap = (seed = 1) => { const s = bench(newJourney(seed), 'middling'); return { ...s, hero: { x: s.hero.x, y: s.room.rows - 1 } }; };
 
-test('no bar in the way in, before the seal; once sealed, its name and all 12 hearts', () => {
+test('no bar in the way in, before the seal; once sealed, its name and all 20 hearts', () => {
   const s = inGap();
   assert.equal(bossFight(s), null);
-  assert.deepEqual(bossFight(step(s, 'up')), { id: 'lampeater', name: 'Lampeater', health: 12, max: 12 });
+  assert.deepEqual(bossFight(step(s, 'up')), { id: 'lampeater', name: 'Lampeater', health: 20, max: 20 });
 });
 
 test('hurt, the bar shows its hearts left; beaten or fallen, it is gone', () => {

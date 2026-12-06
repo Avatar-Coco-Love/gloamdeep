@@ -21,7 +21,7 @@ first-hour goals (6.04). A gentler first mole, not none (6.05).
    cutscene, 0.3.450 (D-1014)
 2. 1.01 The first tank, drafted (S): step 27 (D-991); built, the Bladder
    Tank, 0.3.441 (D-1005)
-3. 1.05 The hero at the Lampeater's door (S), then tune the boss
+3. 1.05 The hero at the Lampeater's door (S), then tune the boss; built, 20 hearts, 0.3.463 (D-1027)
 4. 6.05 Gentler first mole (S), built, 0.3.445 (D-1009); 6.06 Text line never covers the hero (S), built
    at 0.3.427 (D-988), ticked 0.3.446 (D-1010)
 5. 3.05 The Lampeater's material and trophy (S)

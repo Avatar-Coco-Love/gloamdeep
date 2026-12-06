@@ -86,7 +86,7 @@ Middling 97% (the same), Strong all. With its 4 gloamlings at the start
 (0.3.417, D-974): Lean 12%, Middling 79%, Strong 83%. Its guards (0.3.418,
 D-976): Lean 12%, Middling 80%, Strong 83%. Wary (0.3.419, D-977): Lean 7%,
 Middling 79%, Strong 85%. Its 2 lure wisps (0.3.438, D-1002): Lean 21% (35%
-before), Middling 72% (84%), Strong 97% (94%).
+before), Middling 72% (84%), Strong 97% (94%). With 1.05's hero at its door, LV 7 with the Bladder Tank (0.3.463, D-1027), on 20 hearts: Lean 41%, Middling 78%, Strong 93%.
 
 **The owner's Lampeater polish** (raised 2026-11-16, at 0.3.405) Once its
 steps are done, the owner has ideas for its phases, how the cutscenes

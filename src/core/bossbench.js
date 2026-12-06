@@ -16,10 +16,12 @@ import { arenaPlace, hallPlace } from './beaten.js';
 import { layoutAt } from './region.js';
 import { ARENA_DEPTH } from './arena.js';
 
-// § builds: hearts come from Growth's Heart, so health is 5 and one more for each (D-811)
+// § builds: hearts come from Growth's Heart, so health is 5 and one more for each (D-811).
+// Middling is the draft target for a hero at the Lampeater's door (1.05, D-1027): LV 7, its 6 embers
+// in Steady Wick, Tough, Quick Hands and 3 Hearts (8 hearts), Spear, Shell Vest, the Bladder Tank.
 export const BUILDS = {
   lean: { name: 'Lean', held: 'knife', armour: null, grown: {}, bag: { flask: 1 } },
-  middling: { name: 'Middling', held: 'spear', armour: 'ratVest', grown: { steadyWick: 1, heart: 2 }, bag: { flask: 3, mendingDraught: 1 } },
+  middling: { name: 'Middling', held: 'spear', armour: 'shellVest', grown: { steadyWick: 1, heart: 3, tough: 1, quickHands: 1 }, parts: { tank: 'bladderTank' }, bag: { flask: 3, mendingDraught: 1 } },
   strong: { name: 'Strong', held: 'wardenFist', armour: 'shellVest', grown: { steadyWick: 1, heart: 5, quickHands: 1, tough: 1 }, bag: { flask: 5, mendingDraught: 2, wardDraught: 1 } },
 };
 // At half: the braziers left cold, the one at its bottom right (the seal hall's corners, arena.js)
@@ -43,7 +45,7 @@ export function bench(state, id = 'middling', half = false, below = false) {
   }
   if (state.place === place) away.place = 'bench'; // standing in it already: left as if from elsewhere
   const bag = Object.entries(b.bag).reduce((acc, [item, n]) => { for (let k = 0; k < n; k++) acc = bagAdd(acc, item); return acc; }, []);
-  const kit = { ...away, sealSeen: false, fadeSeen: false, held: b.held, tool: null, worn: b.armour ? { armour: [b.armour] } : {}, grown: { ...b.grown }, bag, oil: OIL.start, lit: true, boon: null, poisoned: null, ward: null, glow: null, shade: null, spitproof: null };
+  const kit = { ...away, sealSeen: false, fadeSeen: false, held: b.held, tool: null, worn: b.armour ? { armour: [b.armour] } : {}, grown: { ...b.grown }, parts: { ...b.parts }, bag, oil: OIL.start * (b.parts?.tank ? get(b.parts.tank).part.holds : 1), lit: true, boon: null, poisoned: null, ward: null, glow: null, shade: null, spitproof: null };
   let out;
   if (below) {
     // The room before the hallway, straight below it, and the tile just inside its way up into it (region.js, D-940)

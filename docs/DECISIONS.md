@@ -24,20 +24,6 @@ too. Changed before the merge, the owner's words: not a rule never to
 ask; what really matters, such as the five gameplay rulings (H-71, H-75,
 H-78, H-79, H-81), is still asked, as multiple choice.
 
-**D-993 · 2026-11-18 · Four open questions settled** (the owner's picks)
-A picked duskstar never grows back on a waystone's ring, as boulders
-(answers Q-103; offered too: leave it). Claude's plan for special
-creatures' stories is approved: the lore pages tell the past, the
-Bestiary page what it is now, the guide and people rumours of where it
-is; bosses get all three and every reward, wanderers rumours, a Bestiary
-page, a Feat and perhaps a relic, rare named ones a Bestiary page, a
-Feat and a trophy (part of Q-083; offered too: everything for all;
-later). Play data is kept on the device, with a dev button to save it,
-and near 1.0 also sent if the player opts in, with a privacy note
-(answers Q-052, the owner's own answer). Half and Automatic light are
-measured again at the next audit, then the owner chooses (Q-069;
-offered too: drop them; make Half do more).
-
 **D-995 · 2026-11-19 · The eighteenth audit** (the owner's picks, all
 recommended) At 0.3.433, nothing visible changed. Half and Automatic
 light are dropped, no Light line in Settings (answers Q-069; supersedes
@@ -185,3 +171,17 @@ change play, new names, story). One PR a conversation stays, with no
 exceptions, the owner's words: careful with the context window
 (offered too: a playtest with no decisions first). D-1019 and D-1023 move
 to `archive/DECISIONS-SURFACE.md`, word for word.
+D-993 moves to `archive/DECISIONS-SURFACE.md`, word for word (0.3.463).
+
+**D-1027 · 2026-12-06 · The hero at the Lampeater's door** (the owner's
+picks, all recommended; 1.05; changes D-950's 12 hearts) A draft target
+for a hero reaching depth 8, the bench's Middling: LV 7, its 6 embers in
+Steady Wick, Tough, Quick Hands and 3 Hearts (8 hearts), the Spear, the
+Shell Vest, the Bladder Tank, 3 flasks and a Mending Draught (offered
+too: today's LV 4 with the tank; LV 9 and all of Growth's first row).
+Over 40 seeds, beating every creature on depths 2 to 7 gives about LV
+12, half of them about LV 9. Against it the Lampeater should be won
+about 7 times in 10 (offered too: 5; 8 or 9), so it has 20 hearts, not
+12 (offered too: 22; 16). The bot's 200 fights: Middling 78% (100% on
+12), about 46 turns; Lean 41%; Strong 93%. Its bite, pin, phases and
+snuffs stay as they were.
