@@ -6,6 +6,10 @@
 // tools/release.js once a newer version is in (D-982); stage 0.2's are in history-0.2.js and its split
 // files.
 export const HISTORY_03 = [
+  { v: '0.3.464', date: '2026-12-06', title: 'The Lampeater\'s Gloam Pearl', lines: [
+    "Beating the Lampeater now leaves a Gloam Pearl too, always, on the tile beside Leap's find: a bead of its deep violet gloam with one pink glint. Step on it to take it. The peddler won't buy it: it is kept for the Lampeater's trophy, the next step.",
+    "Decisions: D-1028. D-1024 moved to the archive, word for word.",
+  ] },
   { v: '0.3.463', date: '2026-12-06', title: 'The hero at the Lampeater\'s door', lines: [
     "The Lampeater has 20 hearts, not 12, tuned for a hero who reaches it as a steady explorer: LV 7, 8 hearts, a Spear, a Shell Vest and the Bladder Tank. Such a hero wins about 7 fights in 10, in about 46 turns.",
     "Decisions: D-1027. D-993 moved to the archive, word for word.",

@@ -134,6 +134,9 @@ export const CREATURE_LINES = {
   gloamEyeTake: { texts: ['A gloam eye! A rare find.', 'The eye is cold and smooth.', 'The gloam eye goes in your bag.'], warn: false },
   gloamEyeLook: { texts: ['A gloam eye, for crafting later.', 'It still seems to watch you.', 'It blinks away from your light.'], warn: false },
   gloamEyeFull: { text: "You can't carry more gloam eyes.", warn: false },
+  gloamPearlTake: { texts: ['A gloam pearl, all that is left of it.', 'It is cold, and drinks your light.', 'The gloam pearl goes in your bag.'], warn: false },
+  gloamPearlLook: { texts: ['A gloam pearl, from the Lampeater.', 'Light slides off it like water.', 'Something pink glints deep inside.'], warn: false },
+  gloamPearlFull: { text: "You can't carry more gloam pearls.", warn: false },
   batFangTake: { texts: ['A bat fang! A rare find.', 'A tiny fang, needle sharp.', 'The bat fang goes in your bag.'], warn: false }, // (D-537)
   batFangLook: { texts: ['A bat fang, for a fang charm.', 'Small, white and very sharp.', 'Mind your fingers.'], warn: false },
   batFangFull: { text: "You can't carry more bat fangs.", warn: false },

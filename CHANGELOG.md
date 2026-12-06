@@ -24,6 +24,13 @@ Entry format:
 - Decisions: D-008. Questions closed: Q-001.
 ```
 
+## 0.3.464 (2026-12-06)
+- Beating the Lampeater now leaves a Gloam Pearl too, always, on the
+  tile beside Leap's find: a bead of its deep violet gloam with one pink
+  glint. Step on it to take it. The peddler won't buy it: it is kept for
+  the Lampeater's trophy, the next step.
+- Decisions: D-1028. D-1024 moved to the archive, word for word.
+
 ## 0.3.463 (2026-12-06)
 - The Lampeater has 20 hearts, not 12, tuned for a hero who reaches it
   as a steady explorer: LV 7, 8 hearts, a Spear, a Shell Vest and the
@@ -36,10 +43,3 @@ Entry format:
   they stand, and from now on Claude picks the small things (words,
   colours, looks, timings) and asks only about gameplay and story.
 - Decisions: D-1026. D-1019 and D-1023 moved to the archive, word for word.
-
-## 0.3.461 (2026-11-22)
-- The spark speaks in light. Near a gloamling or the Lampeater, seen or
-  not, its glow cools to violet and dims, and it warms again as they go.
-  Deeper down, nearer the First Light, its glow is a little wider and
-  brighter.
-- Decisions: D-1025. D-1022 moved to the archive, word for word.

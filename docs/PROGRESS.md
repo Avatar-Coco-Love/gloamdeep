@@ -4,12 +4,13 @@
 holds one item, and the log keeps only the last 3 entries. Older entries
 go to the top of `archive/PROGRESS-LOG.md`.
 
-**Version:** 0.3.463 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
+**Version:** 0.3.464 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
 (D-528)
 
 ## Next up
-3.05 The Lampeater's material and trophy (`ROADMAP.md`'s Now, step 5;
-`planning/3-CREATURES.md`): what it leaves when beaten, drafted for the owner.
+3.05's second step (D-1028): the Lampeater Jar made at the workbench from
+1 Gloam Pearl, 2 Mimic Glass and 1 Wood, and set down at home as the
+shelf is (`planning/3-CREATURES.md`).
 
 ## Waiting on the owner
 - Delete the branch `claude/gloamdeep-health-check-2-5uv4gm` on GitHub
@@ -39,9 +40,9 @@ later are in `RESEARCH-2.md` (D-699) and `RESEARCH-PLANNING.md`, and the
 owner's wish list in `RESEARCH.md`.
 
 ## Log (last 3)
+- **2026-12-06, 0.3.464, The Lampeater's Gloam Pearl.** D-1028.
+  Playtest: https://claude.ai/artifact/5HLmpN7ui4C3BmtG2WBKhi
 - **2026-12-06, 0.3.463, The hero at the Lampeater's door.** D-1027.
   Playtest: https://claude.ai/artifact/K7vtboCFebZrZuvzhKR3v2
 - **2026-11-28, 0.3.462, A lighter restart.** D-1026. No playtest:
   nothing in the game changed.
-- **2026-11-22, 0.3.461, The spark speaks in light.** D-1025.
-  Playtest: https://claude.ai/artifact/JMQ4LUuuH8bdkzCScC3ysy

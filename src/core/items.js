@@ -332,6 +332,9 @@ export const ITEMS = {
   // button's icon. Stepped on, it is used up: Leap is learnt for the journey (`learns`), never in the
   // bag, and the card opens (render/abilitycard.js); closed, the door sinks open (beaten.js, doorAfterLeap)
   leapFind: { id: 'leapFind', kind: 'item', name: 'Leap', learns: 'leap', says: 'leapFound', look: 'leapFindLook' },
+  // § gloam pearl (D-1028): the Lampeater's material, its second `sure` find, 1 each time it is
+  // beaten, lying beside Leap's. No `sells`: the peddler won't buy it, as its only use is its trophy.
+  gloamPearl: { id: 'gloamPearl', kind: 'item', name: 'Gloam Pearl', bag: true, max: 20, says: 'gloamPearlTake', look: 'gloamPearlLook', full: 'gloamPearlFull' },
   // § homestone (D-1015): a chip of waystone, made on the workbench's GEAR tab once the home
   // waystone is woken (`bench.after`, recall.js), never found; at most 3 carried. USE, in the
   // bag, spends one: to the home waystone's plate, free, as travel by waystone (recall.js)

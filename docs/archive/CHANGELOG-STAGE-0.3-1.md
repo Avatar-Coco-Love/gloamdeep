@@ -4,6 +4,13 @@ Moved unchanged from `CHANGELOG.md`: 0.3.0 at 0.3.18, 0.3.1 at 0.3.19, 0.3.2 at 
 From 0.3.33 on, `tools/release.js` moves each version here once 3 newer ones are in `CHANGELOG.md` (D-572).
 Newest first. Grep for a version; never read this whole.
 
+## 0.3.461 (2026-11-22)
+- The spark speaks in light. Near a gloamling or the Lampeater, seen or
+  not, its glow cools to violet and dims, and it warms again as they go.
+  Deeper down, nearer the First Light, its glow is a little wider and
+  brighter.
+- Decisions: D-1025. D-1022 moved to the archive, word for word.
+
 ## 0.3.460 (2026-11-22)
 - The story begins: the spark, the guide, waits on depth 2 in the first
   cave room, caught in a knot of gloam, dark threads with violet edges

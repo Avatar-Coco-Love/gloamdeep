@@ -24,7 +24,8 @@ first-hour goals (6.04). A gentler first mole, not none (6.05).
 3. 1.05 The hero at the Lampeater's door (S), then tune the boss; built, 20 hearts, 0.3.463 (D-1027)
 4. 6.05 Gentler first mole (S), built, 0.3.445 (D-1009); 6.06 Text line never covers the hero (S), built
    at 0.3.427 (D-988), ticked 0.3.446 (D-1010)
-5. 3.05 The Lampeater's material and trophy (S)
+5. 3.05 The Lampeater's material and trophy (S): the Gloam Pearl and
+   the Lampeater Jar (D-1028); the pearl, 0.3.464
 6. 3.02 A boss field in the registry (S)
 7. 1.03 A chapter 1 pacing bot (M), with 1.04 An oil budget a floor (S)
 8. 6.04 Phone playtest of the first hour (S), checking 8.03 The lantern

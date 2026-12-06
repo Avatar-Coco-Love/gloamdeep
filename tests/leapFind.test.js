@@ -22,7 +22,7 @@ const beaten = (seed = 1) => {
 test('Leap\'s find: a find learnt, never bagged, drawn as the Leap icon', () => {
   const e = get('leapFind');
   assert.deepEqual([e.kind, e.name, e.learns, !!e.bag], ['item', 'Leap', 'leap', false]);
-  assert.equal(get('lampeater').sure, 'leapFind');
+  assert.deepEqual(get('lampeater').sure, ['leapFind', 'gloamPearl']);
 });
 
 test('the Lampeater always leaves it where it fell, whatever the seed, and says so', () => {

@@ -112,28 +112,6 @@ other players' light, light-routing puzzles, and the bait as the player's
 own pull. Nothing in them is decided. D-1015 moves to
 `archive/DECISIONS-SURFACE.md`, word for word.
 
-**D-1024 · 2026-11-22 · The spark freed** (the owner's picks, all
-recommended, from the mock-up; the first part of the roadmap's 5.04,
-builds D-034, D-508, D-633) A knot of gloam, dark threads with violet
-edges wound round a dim spark, holds the spark in depth 2's room with
-the stairs up, which every journey walks. Bumped with the lantern lit
-it melts, a turn, and the spark is free for good: "The gloam lets go. A
-small warm light comes to your side." With the lantern off it holds:
-"The threads hold fast in the dark.", free. Freed, it floats by the
-hero everywhere and glows; brightening near the First Light and talking
-come later (offered too: a spider's web, an iron cage; depth 1, a depth 2
-side room; only the trap this step; the lines "The spark slips free and
-stays close, as if it knows you.", "The threads melt in your light. The
-spark is free."; a bump that always frees). Claude's calls: its name,
-Gloam knot; never cutting a way, 2 to 4 steps from the stairs where it
-fits, not beside them; an ember melts it, as it lights a torch; the
-line in two halves, one line, as it is too long for a row; the spark by
-the left shoulder, the lantern right, easing and bobbing, rising from
-the knot as it is freed, still with reduced motion; its look and the
-knot's writhe; no sound yet; an older save's kept room gets its knot,
-or the spark freed where none fits; the dev Spark switch. D-1021 moves to
-`archive/DECISIONS-SURFACE.md`, word for word.
-
 **D-1025 · 2026-11-22 · The spark speaks in light** (the owner's picks,
 from the mock-up; builds D-034, D-508, D-633, D-1024) The spark must never
 feel like a fairy: it never blocks a move, says each line once, hints and
@@ -185,3 +163,21 @@ about 7 times in 10 (offered too: 5; 8 or 9), so it has 20 hearts, not
 12 (offered too: 22; 16). The bot's 200 fights: Middling 78% (100% on
 12), about 46 turns; Lean 41%; Strong 93%. Its bite, pin, phases and
 snuffs stay as they were.
+
+**D-1028 · 2026-12-06 · The Lampeater's material** (the owner's picks,
+all recommended; 3.05, its first step; narrows Q-061) Of the drafts on
+the [mock-up page](https://claude.ai/artifact/2xQ4b3M87jf6yztsF1vmHR),
+option A: the Lampeater leaves a **Gloam Pearl**, a bead of its deep
+violet gloam with one pink glint, and its trophy is the **Lampeater
+Jar**, a stoppered jar on a wooden foot holding a little pool of gloam
+and its two glowing pink eyes, made at the workbench from 1 Gloam Pearl,
+2 Mimic Glass and 1 Wood; both names for now (offered too: a Swallowed
+Flame and the Kept Flame; the Lampeater's Gaze and a mount). The pearl is
+a second sure find, 1 each time it is beaten, on the nearest open tile
+beside Leap's; the peddler won't buy it, so the trophy is never lost
+(offered too: sold; 3 of them). The jar is set down at home on its own,
+as the shelf is (offered too: a trophy board first). Three steps: the
+pearl falls (this one, 0.3.464), the jar made and set down, its Bestiary
+page done (offered too: the last two together). Claude's calls: its
+look, its lines, stacks of 20. D-1024 moves to
+`archive/DECISIONS-SURFACE.md`, word for word.
