@@ -32,6 +32,10 @@ at 0.3.245 (D-797), as that page neared 8 KB.
   the surface; it holds the relics found; bumped with the locket in the
   bag, it asks to set it there, else Deconstruct shelf? (D-689, D-690,
   D-693).
+- **Lampeater Jar:** the Lampeater's trophy, the first trophy; made at
+  the workbench from 1 Gloam Pearl, 2 Mimic Glass and 1 Wood, set down on
+  the surface, its pink eyes glowing in the dark; bumped, Deconstruct
+  jar? (D-1028).
 - **Plant, sprout:** Plant on the garden bed's card puts a Gloamberry
   Seed in it; a planted bed shows a sprout until it grows (D-566).
 - **Grow:** a sprout grows into a small gloamberry bush 300 turns after

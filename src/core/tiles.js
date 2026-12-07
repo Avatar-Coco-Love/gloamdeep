@@ -115,6 +115,10 @@ export const TILES = {
   // locket, `both` or neither: with no room for both, "Your bag is full." and they stay.
   // It shows the locket small on its top shelf, with the relics' glow (drawRelics).
   locketShelf: { id: 'locketShelf', kind: 'tile', letter: 'N', name: 'Shelf', solid: true, low: true, made: true, blocksLight: false, panel: 'bed', relic: 'locket', takes: { item: 'shelf', says: 'shelfTake', also: 'locket', both: true } },
+  // The Lampeater Jar set down on the surface, the shelf's way (D-1028): solid, light passing over
+  // it. Bumped, day or night, it opens the bed's ask card, Deconstruct jar?, where Yes `takes` it
+  // back into the bag. Its two pink eyes glow in the dark (drawJarEyes).
+  jarStand: { id: 'jarStand', kind: 'tile', letter: 'v', name: 'Lampeater Jar', solid: true, low: true, made: true, blocksLight: false, panel: 'bed', takes: { item: 'lampeaterJar', says: 'lampeaterJarTake' } },
   // The Mortar and Pestle set down on the surface, the bed's way (D-786): solid, light passing
   // over it. Bumped, day or night, it opens the workbench's card under its `title`, listing its
   // `makes`, each once all its parts have been held (D-826); Deconstruct `takes` it back.

@@ -12,13 +12,13 @@ import { regrow } from '../src/core/regrow.js';
 const COST = [{ id: 'wood', n: 3 }, { id: 'stone', n: 2 }];
 const home = (bag, more = {}) => ({ ...makeState(makeRoom(FIRST_ROOM)), bag, tool: null, ...more });
 
-test('the Shovel is the BUILD tab\'s last slot: 3 Wood, 2 Stone, dim with too few', () => {
+test('the Shovel is the BUILD tab\'s slot before the Lampeater Jar (D-1028): 3 Wood, 2 Stone, dim with too few', () => {
   const s = get('shovel');
   assert.equal(s.name, 'Shovel');
   assert.equal(s.max, 1);
   assert.equal(s.tool, true);
   const makes = benchTabOf('build').makes;
-  assert.equal(makes.at(-1), 'shovel');
+  assert.equal(makes.at(-2), 'shovel');
   const slot = (bag) => benchMakes(bag, 6, [], makes).find((m) => m.item === 'shovel');
   assert.deepEqual(slot(COST), { item: 'shovel', cost: [{ id: 'wood', n: 3, have: 3 }, { id: 'stone', n: 2, have: 2 }], dim: false });
   assert.equal(slot([{ id: 'wood', n: 2 }, { id: 'stone', n: 2 }]).dim, true);

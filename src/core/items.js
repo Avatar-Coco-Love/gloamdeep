@@ -335,6 +335,11 @@ export const ITEMS = {
   // § gloam pearl (D-1028): the Lampeater's material, its second `sure` find, 1 each time it is
   // beaten, lying beside Leap's. No `sells`: the peddler won't buy it, as its only use is its trophy.
   gloamPearl: { id: 'gloamPearl', kind: 'item', name: 'Gloam Pearl', bag: true, max: 20, says: 'gloamPearlTake', look: 'gloamPearlLook', full: 'gloamPearlFull' },
+  // § lampeater jar (D-1028): the Lampeater's trophy, made at the workbench's BUILD tab from 1 Gloam
+  // Pearl, 2 Mimic Glass and 1 Wood, never found, 1 carried, not sold. Set down on the surface the
+  // shelf's way as the jar's tile; its Bestiary page comes at the next step.
+  lampeaterJar: { id: 'lampeaterJar', kind: 'item', name: 'Lampeater Jar', bag: true, max: 1, look: 'lampeaterJarLook', full: 'lampeaterJarFull',
+    bench: { of: { gloamPearl: 1, mimicGlass: 2, wood: 1 }, says: 'lampeaterJarMake', short: 'lampeaterJarShort' }, sets: { tile: 'jarStand', says: 'lampeaterJarSet' } },
   // § homestone (D-1015): a chip of waystone, made on the workbench's GEAR tab once the home
   // waystone is woken (`bench.after`, recall.js), never found; at most 3 carried. USE, in the
   // bag, spends one: to the home waystone's plate, free, as travel by waystone (recall.js)

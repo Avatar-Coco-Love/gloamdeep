@@ -184,9 +184,20 @@ const GLOAM_PEARL = { mirror: false, rows: [
   '', '', '', '', '', '', '', '......kkkk......', '.....k3PP3k.....', '....k23Pj32k....', '....k2j33322k...',
   '....k22p2221k...', '....k122221k....', '.....k1111k.....', '......kkkk......'] };
 
+// § lampeater jar: look A of the 3.05 mock-up (D-1028), the trophy: a stoppered glass jar on a
+// wooden foot, a cork in the trunk's browns, a pale gleam down its left side, a little pool of the
+// Lampeater's gloam inside and its two pink eyes; X the glass's dark, the gloam LAMPEATER_COLOURS'
+const LAMPEATER_JAR = { mirror: false, rows: [
+  '', '.....kkkkkk.....', '.....kWWWWk.....', '.....kNNNNk.....', '....kkCCCCkk....', '...kCXXXXXXCk...',
+  '..kCwXXXXXXXCk..', '..kCwXX33XXXCk..', '..kCX332233XCk..', '..kCX2pp22ppCk..', '..kC12222221Ck..',
+  '..kC11111111Ck..', '...kCCCCCCCCk...', '..kWWWWWWWWWWk..', '..kNNNNNNNNNNk..', '..kkkkkkkkkkkk..'] };
+const JAR_COLOURS = { ...LAMPEATER_COLOURS, X: '#1c2a33' };
+// its eyes, [x, y], drawn again over the dark with their glow (sprites.js, drawJarEyes)
+const JAR_EYES = [[6, 9], [7, 9], [10, 9], [11, 9]];
+
 export {
   RAT, GLOAMLING, LAMPMOTH, FLASK_MIMIC, SCORPION, CAVE_SPIDER, SPIDER_SILK, BAT, BAT_WING,
   BAT_FANG, BAT_GUANO, MOLE, MOLE_MOUND, MOLE_FUR, MOLE_CLAW, SNAPCAP, SNAPCAP_GILL, HERB_MIMIC,
   BONE_RAT, BONE_PILE, OIL_TICK, TICK_SHELL, OIL_BLADDER, RAT_BONE, MIMIC_LEAF, SCORPION_COLOURS, BUNNY, BUNNY_FUR, SKULKER_CRAB, CRAB_SHELL,
-  RIM_LURKER, LURKER_CLAW, FUR_BEDROLL, BEDROLL_LAID, LAMPEATER, LAMPEATER_COLOURS, GLOAM_PEARL,
+  RIM_LURKER, LURKER_CLAW, FUR_BEDROLL, BEDROLL_LAID, LAMPEATER, LAMPEATER_COLOURS, GLOAM_PEARL, LAMPEATER_JAR, JAR_COLOURS, JAR_EYES,
 };

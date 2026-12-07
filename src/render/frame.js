@@ -8,7 +8,7 @@ import { repaintOf } from './patch.js';
 import { shotAt, risenAt, rising, SINK, CRUMBLE } from './cutscene.js';
 import { drawRipples } from './water.js';
 import { drawRoosts } from './roosts.js';
-import { drawHero, drawItems, drawEnemies, drawGlows, drawRelics, drawShelfRelics, drawGlobs, drawPeople, wearLook, wornHero } from './sprites.js';
+import { drawHero, drawItems, drawEnemies, drawGlows, drawRelics, drawShelfRelics, drawJarEyes, drawGlobs, drawPeople, wearLook, wornHero } from './sprites.js';
 import { drawTrip, tripHides } from './trip.js';
 import { drawLight, flicker } from './light.js';
 import { drawBeam, BEAM_MS } from './beam.js';
@@ -299,6 +299,7 @@ export function createFrame(app, ui) {
         if (lightOn) drawEchoes(rc, echoed(s), t, still(), foeAt); // the Echo Charm's pale outlines, near creatures in the dark (D-805)
         drawRelics(rc, s.items, t, still()); // a relic's own violet glow, seen in the dark (D-692)
         drawShelfRelics(rc, s.room, t, still()); // and a relic's on the shelf (D-693)
+        drawJarEyes(rc, s.room, t, still()); // the Lampeater Jar's eyes, seen in the dark (D-1028)
         if (runesSeen(s)) drawRunes(rc, s.room.runes, t, still()); // the rune wall's runes, seen in the dark (D-928)
         drawGlobs(rc, s.globs, t, still()); // the Spit grub's globs in flight, seen in the dark (D-688)
         if (marksShown(app.settings)) { // Attack marks (D-730)
