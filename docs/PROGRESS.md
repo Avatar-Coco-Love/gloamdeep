@@ -4,7 +4,7 @@
 holds one item, and the log keeps only the last 3 entries. Older entries
 go to the top of `archive/PROGRESS-LOG.md`.
 
-**Version:** 0.3.465 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
+**Version:** 0.3.466 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
 (D-528)
 
 ## Next up
@@ -39,9 +39,8 @@ later are in `RESEARCH-2.md` (D-699) and `RESEARCH-PLANNING.md`, and the
 owner's wish list in `RESEARCH.md`.
 
 ## Log (last 3)
+- **2026-12-07, 0.3.466, DECISIONS.md trimmed.** D-1029. Docs only.
 - **2026-12-07, 0.3.465, The Lampeater Jar.** D-1028.
   Playtest: https://claude.ai/artifact/2jv2rdaNwm8DTcK11B8g51
 - **2026-12-06, 0.3.464, The Lampeater's Gloam Pearl.** D-1028.
   Playtest: https://claude.ai/artifact/5HLmpN7ui4C3BmtG2WBKhi
-- **2026-12-06, 0.3.463, The hero at the Lampeater's door.** D-1027.
-  Playtest: https://claude.ai/artifact/K7vtboCFebZrZuvzhKR3v2

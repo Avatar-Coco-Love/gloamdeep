@@ -3201,3 +3201,12 @@ the knot as it is freed, still with reduced motion; its look and the
 knot's writhe; no sound yet; an older save's kept room gets its knot,
 or the spark freed where none fits; the dev Spark switch. D-1021 moves to
 `archive/DECISIONS-SURFACE.md`, word for word.
+
+**D-1020 · 2026-11-21 · Ideas from "how will it be special?"** (the
+owner's wish) Asked what makes Gloamdeep unique and how far it can go,
+Claude's ideas from that talk are kept for later in a new page,
+`RESEARCH-3.md`, as `RESEARCH-2.md` is near 8 KB: light decides the boss
+fights, your lights a map of your journey, the surface answers the deep,
+other players' light, light-routing puzzles, and the bait as the player's
+own pull. Nothing in them is decided. D-1015 moves to
+`archive/DECISIONS-SURFACE.md`, word for word.

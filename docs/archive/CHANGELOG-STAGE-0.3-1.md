@@ -4,6 +4,12 @@ Moved unchanged from `CHANGELOG.md`: 0.3.0 at 0.3.18, 0.3.1 at 0.3.19, 0.3.2 at 
 From 0.3.33 on, `tools/release.js` moves each version here once 3 newer ones are in `CHANGELOG.md` (D-572).
 Newest first. Grep for a version; never read this whole.
 
+## 0.3.463 (2026-12-06)
+- The Lampeater has 20 hearts, not 12, tuned for a hero who reaches it
+  as a steady explorer: LV 7, 8 hearts, a Spear, a Shell Vest and the
+  Bladder Tank. Such a hero wins about 7 fights in 10, in about 46 turns.
+- Decisions: D-1027. D-993 moved to the archive, word for word.
+
 ## 0.3.462 (2026-11-28)
 - A lighter restart, nothing in the game changed. The next step is the
   hero at the Lampeater's door. Claude's earlier drafts are approved as

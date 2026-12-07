@@ -852,3 +852,33 @@ D-967 took out (H-85). TECH-2 sends newer tiles and places to
 CONTENT-5; STORE.md's Needed row: ship only the 117 sound files the game
 plays, 9.9 MB of 23 MB (H-86). D-979, D-986 and D-987 move to
 `archive/DECISIONS-AUDITS.md`, word for word.
+
+**D-980 · 2026-11-18 · The health check's steps, hands-off** (the owner's
+wish) The owner, at work, asked that the third health check's steps
+(D-979) be done without their picks: Claude builds its own recommended
+fix for each finding, keeps to what the finding and the decisions
+already say, invents nothing new, and lists every pick in the PR and the
+handoff, so the owner can change any before merging. Merging stays the
+owner's call, one step a conversation as before. `CLAUDE.md` says it
+too. Changed before the merge, the owner's words: not a rule never to
+ask; what really matters, such as the five gameplay rulings (H-71, H-75,
+H-78, H-79, H-81), is still asked, as multiple choice.
+
+**D-995 · 2026-11-19 · The eighteenth audit** (the owner's picks, all
+recommended) At 0.3.433, nothing visible changed. Half and Automatic
+light are dropped, no Light line in Settings (answers Q-069; supersedes
+D-432, D-433, D-435, D-437; offered too: build them as decided; keep
+waiting): measured again on the simulated slow phone (4× slower), Full
+takes 5 to 6 ms of light a frame and 55 to 60 fps in the dark and the
+arena; Half, built for the measure and taken out again, saves about
+1.5 ms and no fps; at 6× slower, walking in the dark, Full 46 fps,
+Half 54. They can come back if a slow phone struggles. Sound's file
+list goes from `render/sound.js` to `sound-files.js` and `-2`, so
+sound.js is under 20 KB (offered too: sprites.js in two; a section of
+main.js); D-977, D-978 and D-988 to D-990 move to the archive (offered
+too: the health check's three only; none); the lines since the last
+audit to `archive/WORKFLOW-8.md`; all word for word. perf.js's surface
+walk takes the first way with 4 open tiles, as it was chopping a tree
+(offered too: a digging scene as well; as is). A bug hunt over the code
+since 0.3.394, and the measure: F-9 and F-10 in `BUGS.md`; which to fix,
+and when, is the owner's pick. The next audit is at 0.3.473.
