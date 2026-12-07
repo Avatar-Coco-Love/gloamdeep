@@ -2,6 +2,8 @@
 
 Entries moved out of `docs/PROGRESS.md`, newest first.
 
+- **2026-11-28, 0.3.462, A lighter restart.** D-1026. No playtest:
+  nothing in the game changed.
 - **2026-11-22, 0.3.461, The spark speaks in light.** D-1025.
   Playtest: https://claude.ai/artifact/JMQ4LUuuH8bdkzCScC3ysy
 - **2026-11-22, 0.3.460, The spark freed.** D-1024.

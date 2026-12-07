@@ -6,6 +6,11 @@
 // tools/release.js once a newer version is in (D-982); stage 0.2's are in history-0.2.js and its split
 // files.
 export const HISTORY_03 = [
+  { v: '0.3.465', date: '2026-12-07', title: 'The Lampeater Jar', lines: [
+    "Make the Lampeater Jar at the workbench, the last slot on its BUILD tab, from 1 Gloam Pearl, 2 Mimic Glass and 1 Wood: a stoppered glass jar on a wooden foot, a little pool of gloam inside and the Lampeater's two pink eyes. You carry one, and the peddler won't buy it.",
+    "Set it down on the surface as you do the shelf. Its eyes glow softly pink in the dark. Bump it and it asks \"Deconstruct jar?\" with \"Its eyes still follow you.\"; Yes puts it back in your bag.",
+    "Decisions: D-1028, its second step.",
+  ] },
   { v: '0.3.464', date: '2026-12-06', title: 'The Lampeater\'s Gloam Pearl', lines: [
     "Beating the Lampeater now leaves a Gloam Pearl too, always, on the tile beside Leap's find: a bead of its deep violet gloam with one pink glint. Step on it to take it. The peddler won't buy it: it is kept for the Lampeater's trophy, the next step.",
     "Decisions: D-1028. D-1024 moved to the archive, word for word.",

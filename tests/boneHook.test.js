@@ -13,11 +13,11 @@ import { strikeFish, zoneWidth } from '../src/core/fishing.js';
 const start = (bag, more = {}) => ({ ...makeState(makeRoom(FIRST_ROOM)), bag, ...more });
 const HOOK = { id: 'boneHook', n: 1 };
 
-test('the Bone Hook is the BUILD tab\'s last slot: 3 Rat Bone and 1 Spider Silk, dim with too few', () => {
+test('the Bone Hook is the BUILD tab\'s slot before the Shovel and the Lampeater Jar: 3 Rat Bone and 1 Spider Silk, dim with too few', () => {
   const hook = get('boneHook');
   assert.equal(hook.name, 'Bone Hook');
   assert.equal(hook.max, 1);
-  const last = (bag) => benchMakes(bag, 6, [], benchTabOf('build').makes).at(-2);
+  const last = (bag) => benchMakes(bag, 6, [], benchTabOf('build').makes).at(-3);
   assert.deepEqual(last([{ id: 'ratBone', n: 3 }, { id: 'spiderSilk', n: 1 }]), { item: 'boneHook', cost: [{ id: 'ratBone', n: 3, have: 3 }, { id: 'spiderSilk', n: 1, have: 1 }], dim: false });
   assert.equal(last([{ id: 'ratBone', n: 2 }, { id: 'spiderSilk', n: 1 }]).dim, true);
 });

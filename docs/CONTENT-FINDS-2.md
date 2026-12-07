@@ -40,3 +40,4 @@ the Venom Sac's row since names the centipede too (D-654).
 | --- | --- | --- | --- | --- | --- |
 | `homestone` | USE in the bag: to the home waystone's plate, used up, free as waystone travel; barred with a creature awake beside or chasing; one stack only | 3 | never | the workbench's GEAR tab, once the home waystone is woken: 5 Duskstar, 5 Stone | D-1015 |
 | `gloamPearl` | kept for the Lampeater's trophy; the peddler won't buy it | 20 | never | the Lampeater, beaten: always 1, beside Leap's find | D-1028 |
+| `lampeaterJar` | the Lampeater's trophy: set down on the surface as the jar; the peddler won't buy it | 1 | never | the workbench's BUILD tab, last: 1 Gloam Pearl, 2 Mimic Glass, 1 Wood | D-1028 |

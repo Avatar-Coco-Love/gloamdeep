@@ -24,6 +24,16 @@ Entry format:
 - Decisions: D-008. Questions closed: Q-001.
 ```
 
+## 0.3.465 (2026-12-07)
+- Make the Lampeater Jar at the workbench, the last slot on its BUILD
+  tab, from 1 Gloam Pearl, 2 Mimic Glass and 1 Wood: a stoppered glass
+  jar on a wooden foot, a little pool of gloam inside and the
+  Lampeater's two pink eyes. You carry one, and the peddler won't buy it.
+- Set it down on the surface as you do the shelf. Its eyes glow softly
+  pink in the dark. Bump it and it asks "Deconstruct jar?" with "Its
+  eyes still follow you."; Yes puts it back in your bag.
+- Decisions: D-1028, its second step.
+
 ## 0.3.464 (2026-12-06)
 - Beating the Lampeater now leaves a Gloam Pearl too, always, on the
   tile beside Leap's find: a bead of its deep violet gloam with one pink
@@ -36,10 +46,3 @@ Entry format:
   as a steady explorer: LV 7, 8 hearts, a Spear, a Shell Vest and the
   Bladder Tank. Such a hero wins about 7 fights in 10, in about 46 turns.
 - Decisions: D-1027. D-993 moved to the archive, word for word.
-
-## 0.3.462 (2026-11-28)
-- A lighter restart, nothing in the game changed. The next step is the
-  hero at the Lampeater's door. Claude's earlier drafts are approved as
-  they stand, and from now on Claude picks the small things (words,
-  colours, looks, timings) and asks only about gameplay and story.
-- Decisions: D-1026. D-1019 and D-1023 moved to the archive, word for word.

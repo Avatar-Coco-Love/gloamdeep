@@ -4,6 +4,13 @@ Moved unchanged from `CHANGELOG.md`: 0.3.0 at 0.3.18, 0.3.1 at 0.3.19, 0.3.2 at 
 From 0.3.33 on, `tools/release.js` moves each version here once 3 newer ones are in `CHANGELOG.md` (D-572).
 Newest first. Grep for a version; never read this whole.
 
+## 0.3.462 (2026-11-28)
+- A lighter restart, nothing in the game changed. The next step is the
+  hero at the Lampeater's door. Claude's earlier drafts are approved as
+  they stand, and from now on Claude picks the small things (words,
+  colours, looks, timings) and asks only about gameplay and story.
+- Decisions: D-1026. D-1019 and D-1023 moved to the archive, word for word.
+
 ## 0.3.461 (2026-11-22)
 - The spark speaks in light. Near a gloamling or the Lampeater, seen or
   not, its glow cools to violet and dims, and it warms again as they go.

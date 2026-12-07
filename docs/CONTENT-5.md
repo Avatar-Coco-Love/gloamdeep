@@ -24,6 +24,7 @@ Tiles added once `CONTENT-3.md` neared 8 KB (0.3.337).
 | id | What it does | Grows back | Where | Decisions |
 | --- | --- | --- | --- | --- |
 | `archway` | Archway: a round-topped opening in the wall, dark all the way in, its stone rim a shade lighter; walked onto, it goes through, as stairs do, "You go through the archway.", to the room beyond a Leap gap and back, the hero arriving on the other side's Archway | | in the corner past each Leap gap, depths 5 to 8: one wall tile beside the corner only, on the room's outer edge where it can be (about 2 gaps in 3), farthest from the Gap (`beyond.js`); in the room beyond, the middle of the edge facing back | D-970 |
+| `jarStand` | the Lampeater Jar set down, its two pink eyes glowing in the dark: bumped, Deconstruct jar? "Its eyes still follow you.", back in the bag | | set down on the surface | D-1028 |
 
 ## Places, continued
 | id | What it is | Where | Decisions |

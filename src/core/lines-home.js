@@ -36,6 +36,11 @@ export const HOME_LINES = {
   shelfShort: { text: 'You need 4 Wood, 2 Stone.', warn: false }, // too few, free
   shelfSet: { text: 'You set down the shelf.', warn: false }, // a turn
   shelfTake: { text: 'You take down the shelf.', warn: false }, // Yes on Deconstruct shelf?, a turn
+  lampeaterJarMake: { text: 'You make the Lampeater Jar.', warn: false }, // its line on the bench's BUILD tab, a turn (D-1028)
+  lampeaterJarFull: { text: 'You already carry the jar.', warn: false }, // only 1 is carried, free
+  lampeaterJarShort: { text: 'You need 1 Pearl, 2 Glass, 1 Wood.', warn: false }, // too few, free; short names, the full ones too long for the strip
+  lampeaterJarSet: { text: 'You set down the Lampeater Jar.', warn: false }, // a turn
+  lampeaterJarTake: { text: 'You take down the jar.', warn: false }, // Yes on Deconstruct jar?, a turn
   mortarMake: { text: 'You make a mortar and pestle.', warn: false }, // MAKE on the bag's Make tab, a turn (D-786)
   mortarFull: { text: 'You already carry a mortar.', warn: false }, // only 1 is carried, free
   mortarSet: { text: 'You set down the mortar.', warn: false }, // a turn
@@ -64,6 +69,7 @@ export const HOME_LINES = {
   rubbleClear: { text: 'The rubble falls away.', warn: false }, // the third: cleared, nothing taken
   bedLook: { texts: ['A bed, folded small.', 'Set it down on the surface.', 'Sleep in it at night.'], warn: false },
   gardenBedLook: { texts: ['A box of soft soil.', 'Set it down on the surface.', 'Seeds grow in it.'], warn: false }, // (D-565)
+  lampeaterJarLook: { texts: ['The Lampeater, kept small.', 'Set it down at home.', 'Two pink eyes watch from the glass.'], warn: false }, // (D-1028)
   shelfLook: { texts: ['A wooden shelf, in pieces.', 'Set it down on the surface.', 'Relics rest on it.'], warn: false }, // (D-690), drafted for the playtest
   mortarLook: { texts: ['A stone bowl and a wooden pestle.', 'Set it down on the surface.', 'Grind finds into draughts.'], warn: false }, // (D-786)
   sleep: { text: 'You sleep and wake rested.', warn: false }, // the bed at night (D-488)
