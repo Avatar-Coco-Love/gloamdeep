@@ -24,6 +24,12 @@ Entry format:
 - Decisions: D-008. Questions closed: Q-001.
 ```
 
+## 0.3.466 (2026-12-07)
+- DECISIONS.md is trimmed: finished decisions move to the archive word
+  for word, the planning run's five to their own page. Nothing in the
+  game changed.
+- Decisions: D-1029.
+
 ## 0.3.465 (2026-12-07)
 - Make the Lampeater Jar at the workbench, the last slot on its BUILD
   tab, from 1 Gloam Pearl, 2 Mimic Glass and 1 Wood: a stoppered glass
@@ -40,9 +46,3 @@ Entry format:
   glint. Step on it to take it. The peddler won't buy it: it is kept for
   the Lampeater's trophy, the next step.
 - Decisions: D-1028. D-1024 moved to the archive, word for word.
-
-## 0.3.463 (2026-12-06)
-- The Lampeater has 20 hearts, not 12, tuned for a hero who reaches it
-  as a steady explorer: LV 7, 8 hearts, a Spear, a Shell Vest and the
-  Bladder Tank. Such a hero wins about 7 fights in 10, in about 46 turns.
-- Decisions: D-1027. D-993 moved to the archive, word for word.
