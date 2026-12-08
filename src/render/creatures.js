@@ -39,11 +39,19 @@ function icons() {
 }
 const iconOf = (move) => (ICONS || icons())[move.kind === 'bite' ? 'bite' : `${move.dx},${move.dy}`];
 
-// The drawn part of a 16 × 16 sprite, found once per sprite
+// The drawn part of a 16 × 16 sprite, found once per sprite, read back from a copy on a canvas
+// kept for reading, so the sprite itself stays quick to draw (no willReadFrequently warning)
 const boxes = new Map();
+let reader = null;
+function pixelsOf(img) {
+  reader ||= document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+  reader.canvas.width = img.width; reader.canvas.height = img.height; // cleared
+  reader.drawImage(img, 0, 0);
+  return reader.getImageData(0, 0, img.width, img.height).data;
+}
 function boxOf(img) {
   if (boxes.has(img)) return boxes.get(img);
-  const { data } = img.getContext('2d').getImageData(0, 0, img.width, img.height);
+  const data = pixelsOf(img);
   let x0 = img.width, y0 = img.height, x1 = -1, y1 = -1;
   for (let i = 3; i < data.length; i += 4) {
     if (!data[i]) continue;

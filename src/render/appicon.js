@@ -1,8 +1,11 @@
 // § app icon: the home-screen icon, the lit lantern of the lantern switch
 // (hud.js) on nothing at all, drawn in code to PNG data URLs (D-375), and
-// the app card added to the page with it (core/install.js).
+// the app card added to the page with it (core/install.js). The same lantern,
+// 32 pixels, is the browser tab's icon, so no favicon.ico is asked for.
 import { ICON_SIZES, APPLE_ICON_SIZE, appBase, buildManifest, manifestHref, lanternFit } from '../core/install.js';
 import { LANTERN_ICON, LANTERN_ON } from './hud.js';
+
+const TAB_ICON_SIZE = 32; // the tab's icon: the 5 × 5 lantern at 5 pixels a pixel
 
 function iconUrl(size) {
   const c = document.createElement('canvas');
@@ -27,6 +30,7 @@ export function addAppCard() {
     const icons = ICON_SIZES.map((size) => ({ size, src: iconUrl(size) }));
     addLink('manifest', manifestHref(buildManifest(appBase(location.href), icons)));
     addLink('apple-touch-icon', iconUrl(APPLE_ICON_SIZE), `${APPLE_ICON_SIZE}x${APPLE_ICON_SIZE}`);
+    addLink('icon', iconUrl(TAB_ICON_SIZE), `${TAB_ICON_SIZE}x${TAB_ICON_SIZE}`);
   } catch {
     // no canvas or no page head: no install
   }
