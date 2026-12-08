@@ -24,11 +24,9 @@ export async function serve() {
     const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
     const file = normalize(join(ROOT, path === '/' ? '/index.html' : path));
     if (!file.startsWith(ROOT)) return res.writeHead(403).end();
-    try {
-      res.writeHead(200, { 'content-type': TYPES[file.slice(file.lastIndexOf('.'))] ?? 'text/plain' }).end(readFileSync(file));
-    } catch {
-      res.writeHead(404).end();
-    }
+    let body;
+    try { body = readFileSync(file); } catch { return res.writeHead(404).end(); }
+    res.writeHead(200, { 'content-type': TYPES[file.slice(file.lastIndexOf('.'))] ?? 'text/plain' }).end(body);
   });
   await new Promise((ok) => server.listen(0, '127.0.0.1', ok));
   return { url: `http://127.0.0.1:${server.address().port}/`, close: () => server.close() };
