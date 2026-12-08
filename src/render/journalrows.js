@@ -9,7 +9,7 @@ import { drawText, textWidth } from './font.js';
 import { PAD } from './bag.js';
 import { wrap } from './history.js';
 import { recordRows } from '../core/journal.js';
-import { bestiaryRows, pageOf, NONE, FIGHT_HEADING } from '../core/bestiary.js';
+import { bestiaryRows, pageOf, NONE, FIGHT_HEADING, TROPHY_HEADING } from '../core/bestiary.js';
 import { featRows, glintsText, tally } from '../core/feats.js';
 import { questRows, NONE as NO_GOALS } from '../core/goals.js';
 
@@ -87,7 +87,8 @@ function drawBestiary(c, card, book, sprites, beast, first) {
 
 // § page: one creature's page (D-631): its drawing at twice the size, its name and counts beside
 // it, then how it acts in light words, or the hint in grey; under a gold heading, how to fight
-// it, or its count down in grey (D-632). The words under the drawing scroll
+// it, or its count down in grey (D-632); then its trophy, if it has one (D-1032). The words under
+// the drawing scroll
 const PAGE_Y = 54, BIG = 2 * SPRITE_W, ACTS_GAP = 12, LINE_H = 11, FIGHT_GAP = 8;
 function pageRows(card, p) {
   const w = card.w - 2 * PAD, top = card.y + PAGE_Y + BIG + ACTS_GAP;
@@ -95,6 +96,10 @@ function pageRows(card, p) {
     ...wrap(p.acts, w).map((text) => ({ text, colour: p.known ? CORE : GREY, h: LINE_H, dy: 0 })),
     { text: FIGHT_HEADING, colour: GOLD, h: FIGHT_GAP + LINE_H + 2, dy: FIGHT_GAP },
     ...wrap(p.fights, w).map((text) => ({ text, colour: p.skilled ? CORE : GREY, h: LINE_H, dy: 0 })),
+    ...(p.trophy ? [ // its trophy, as how to fight it (D-1032)
+      { text: TROPHY_HEADING, colour: GOLD, h: FIGHT_GAP + LINE_H + 2, dy: FIGHT_GAP },
+      ...wrap(p.trophy.text, w).map((text) => ({ text, colour: p.trophy.made ? CORE : GREY, h: LINE_H, dy: 0 })),
+    ] : []),
   ];
   return { rows, hs: rows.map((r) => r.h), top, h: card.y + card.h - top };
 }

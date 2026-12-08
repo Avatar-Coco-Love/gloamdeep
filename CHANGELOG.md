@@ -24,6 +24,13 @@ Entry format:
 - Decisions: D-008. Questions closed: Q-001.
 ```
 
+## 0.3.469 (2026-12-08)
+- The Lampeater's Bestiary page is done: under How to fight it, a new
+  gold heading, Its trophy, says in grey where to make the Lampeater Jar
+  and from what. Once you make the jar it says "The Lampeater Jar, made.
+  This page is done.", for good.
+- Decisions: D-1032.
+
 ## 0.3.468 (2026-12-08)
 - Fixed: keys no longer stop working. After clicking a round button or
   a Dev Tools control, Space, Enter, the arrows and WASD go to the game
@@ -37,9 +44,3 @@ Entry format:
 - Nori's playtest is logged: four bugs found there to look into, among
   them keys that stop working. Nothing in the game changed.
 - Decisions: D-1030.
-
-## 0.3.466 (2026-12-07)
-- DECISIONS.md is trimmed: finished decisions move to the archive word
-  for word, the planning run's five to their own page. Nothing in the
-  game changed.
-- Decisions: D-1029.

@@ -6,6 +6,10 @@
 // tools/release.js once a newer version is in (D-982); stage 0.2's are in history-0.2.js and its split
 // files.
 export const HISTORY_03 = [
+  { v: '0.3.469', date: '2026-12-08', title: 'The Lampeater\'s page done', lines: [
+    "The Lampeater's Bestiary page is done: under How to fight it, a new gold heading, Its trophy, says in grey where to make the Lampeater Jar and from what. Once you make the jar it says \"The Lampeater Jar, made. This page is done.\", for good.",
+    "Decisions: D-1032.",
+  ] },
   { v: '0.3.468', date: '2026-12-08', title: 'Nori\'s bugs fixed', lines: [
     "Fixed: keys no longer stop working. After clicking a round button or a Dev Tools control, Space, Enter, the arrows and WASD go to the game again; Space on a round button reached with Tab waits a turn.",
     "Fixed: the map shows the start room at once on a new journey.",
