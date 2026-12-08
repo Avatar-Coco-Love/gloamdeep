@@ -6,6 +6,12 @@
 // tools/release.js once a newer version is in (D-982); stage 0.2's are in history-0.2.js and its split
 // files.
 export const HISTORY_03 = [
+  { v: '0.3.468', date: '2026-12-08', title: 'Nori\'s bugs fixed', lines: [
+    "Fixed: keys no longer stop working. After clicking a round button or a Dev Tools control, Space, Enter, the arrows and WASD go to the game again; Space on a round button reached with Tab waits a turn.",
+    "Fixed: the map shows the start room at once on a new journey.",
+    "Fixed: the browser tab shows a small lit lantern, and old lines no longer stay in the page's hidden text after they fade.",
+    "Decisions: D-1031. Bugs fixed: B-015, B-018.",
+  ] },
   { v: '0.3.467', date: '2026-12-08', title: 'Nori\'s playtest logged', lines: [
     "Nori's playtest is logged: four bugs found there to look into, among them keys that stop working. Nothing in the game changed.",
     "Decisions: D-1030.",

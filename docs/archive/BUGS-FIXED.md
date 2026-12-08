@@ -3,6 +3,20 @@
 Bugs from `docs/BUGS.md`, moved here word for word once fixed (D-852),
 newest first, each with the version that fixed it. Grep only.
 
+Fixed in 0.3.468 (D-1031):
+
+**B-015 · 2026-12-08 · Keys stop working**
+Movement keys and bump attacks do nothing. On depth 5, about 55 Space
+presses next to enemies changed nothing; opening and closing the map
+brought it back. In the Lampeater fight, one click on the picture did.
+Seen in all three sessions. Likely cause, read in `src/input/input.js`:
+Space goes to a button that has focus (the map button, a Dev Tools
+button) instead of waiting, and the arrows move the Dev Tools oil slider
+while it has focus.
+
+**B-018 · 2026-12-08 · The map is blank on a new journey**
+No hero dot and no ground on the map until the first move.
+
 Fixed in 0.3.448 (D-1012), the chest card's half:
 
 **B-014 · 2026-11-21 · The chest's card too short for a big bag, in a small window**

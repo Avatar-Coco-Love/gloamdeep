@@ -97,3 +97,14 @@ recommended one; offered too: look into the lost keys first, check all
 16 in a browser first, leave it) Nori's notes from playing 0.3.466 go in
 `BUGS.md`: the four that look real as B-015 to B-018, the rest in a
 "seen but not confirmed" line. Nothing in the game changed.
+
+**D-1031 · 2026-12-08 · Nori's bugs fixed** (the owner's pick: fix all
+the bugs, Claude's recommended fixes, answers D-1030's "which and when")
+Checked in a browser: B-015 fixed (in play Space, Enter, arrows and WASD
+reach the game when a click left a button or the dev oil slider
+focused; Space on a Tab-reached round button waits a turn, Enter still
+presses it), B-018 fixed (the start room is on the map at once, by
+daylight). B-016 and B-017 not reproduced; they stay open. Small, also
+fixed: old message text kept in the hidden screen-reader line, six
+canvas warnings, no tab icon (the lit lantern, drawn in code). The map
+button hidden in the fight is meant (D-1004).

@@ -69,7 +69,7 @@ export function createLanternButton(canvas, { onSwitch }) {
   const icon = document.createElement('canvas');
   icon.width = icon.height = 5;
   button.append(icon);
-  button.addEventListener('click', (ev) => { onSwitch(); if (ev.detail) button.blur(); }); // a tap or click lets go of the focus; Enter or Space keeps it
+  button.addEventListener('click', (ev) => { onSwitch(); if (ev.detail) button.blur(); }); // a tap or click lets go of the focus; Enter keeps it (in play Space waits a turn, B-015)
   document.body.append(button);
 
   const { area, fade } = keepFading(canvas, button, 0, LANTERN);
