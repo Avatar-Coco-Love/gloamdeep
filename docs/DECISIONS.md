@@ -108,3 +108,13 @@ daylight). B-016 and B-017 not reproduced; they stay open. Small, also
 fixed: old message text kept in the hidden screen-reader line, six
 canvas warnings, no tab icon (the lit lantern, drawn in code). The map
 button hidden in the fight is meant (D-1004).
+
+**D-1032 · 2026-12-08 · The Lampeater's Bestiary page done** (the
+owner's pick, the recommended one; 3.05's last step, D-1028; offered
+too: check the three unconfirmed Lampeater bugs) Under "How to fight
+it", a gold "Its trophy" heading: before one is beaten, "Beat one to
+learn its trophy." in grey; then, in grey, where it is made and from
+what; once the jar is made, in light words, "The Lampeater Jar, made.
+This page is done.", kept in the profile for good. Only a creature with
+a trophy shows the heading. Claude's calls (D-1026): the heading, the
+lines, making counted as an event, not after a dev jump.

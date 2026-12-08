@@ -3,6 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { makeRoom, SKY, tileAt } from '../src/core/room.js';
+import { pageOf, pageWords, booked, TROPHY_HINT } from '../src/core/bestiary.js';
 import { get } from '../src/core/registry.js';
 import { makeState, makeAt, setDown, takeDown, panelBeside } from '../src/core/turn.js';
 import { benchMakes, TAKE_ASKS, benchTabOf } from '../src/core/menu.js';
@@ -40,4 +41,20 @@ test('bumped, day or night, it opens its ask card, Deconstruct jar?', () => {
   for (const turn of [0, 200]) assert.deepEqual(panelBeside({ ...set, turn }, 'right'), { x: 3, y: 2 });
   assert.equal(get('jarStand').panel, 'bed');
   assert.deepEqual(TAKE_ASKS.jarStand, ['Deconstruct jar?', 'Its eyes still follow you.']);
+});
+
+// § its Bestiary page done (D-1032): making the jar marks the Lampeater's page for good
+test('the jar made marks its page done, its trophy under its own heading (D-1032)', () => {
+  const made = makeAt(outside([{ id: 'gloamPearl', n: 1 }, { id: 'mimicGlass', n: 2 }, { id: 'wood', n: 1 }]), 'lampeaterJar');
+  assert.ok(made.events.some((e) => e.type === 'make' && e.id === 'lampeaterJar'));
+  const book = { lampeater: { met: 1, beaten: 1 } };
+  assert.equal(pageOf({ lampeater: { met: 1, beaten: 0 } }, 'lampeater').trophy.text, TROPHY_HINT);
+  assert.equal(pageOf(book, 'lampeater').trophy.text, 'Make the Lampeater Jar at the workbench, from 1 Gloam Pearl, 2 Mimic Glass and 1 Wood.');
+  const done = booked(book, made.events);
+  assert.deepEqual(done.lampeater, { met: 1, beaten: 1, trophy: true });
+  assert.deepEqual(pageOf(done, 'lampeater').trophy, { made: true, text: 'The Lampeater Jar, made. This page is done.' });
+  assert.match(pageWords(done, 'lampeater'), /Its trophy: The Lampeater Jar, made\. This page is done\. Esc/);
+  assert.equal(booked(book, made.events, true), book, 'not after a dev jump');
+  assert.equal(pageOf(book, 'rat').trophy, undefined, 'a creature with no trophy yet: no heading');
+  assert.equal(booked(book, makeAt(outside([{ id: 'wood', n: 5 }, { id: 'ratTail', n: 2 }]), 'bed').events), book, 'other things made: no change');
 });

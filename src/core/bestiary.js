@@ -21,16 +21,21 @@ export function meet(state) {
   return next;
 }
 
-// § counting: the book, { [id]: { met, beaten } }, after this action's events: a `meet` adds
-// one met, a `beat` one beaten, and one met too when it was `unmet`. A dev jump stops the
-// counting, as for Records (D-232).
+// § counting: the book, { [id]: { met, beaten, trophy } }, after this action's events: a `meet`
+// adds one met, a `beat` one beaten, and one met too when it was `unmet`; a `make` of a
+// creature's trophy marks it `trophy: true` for good, its page done (D-466, D-1032). A dev
+// jump stops the counting, as for Records (D-232).
+const trophyOf = (item) => ALL.find((c) => c.kind === 'enemy' && c.trophy === item)?.id;
+const counts = (e) => e.type === 'meet' || e.type === 'beat' || (e.type === 'make' && trophyOf(e.id));
 export function booked(book, events, jumped = false) {
-  if (jumped || !events.some((e) => e.type === 'meet' || e.type === 'beat')) return book;
+  if (jumped || !events.some(counts)) return book;
   const next = { ...book };
-  const add = (id, k) => { next[id] = { met: 0, beaten: 0, ...next[id] }; next[id][k]++; };
+  const entry = (id) => (next[id] = { met: 0, beaten: 0, ...next[id] });
+  const add = (id, k) => { entry(id)[k]++; };
   for (const e of events) {
     if (e.type === 'meet') add(e.id, 'met');
     if (e.type === 'beat') { if (!e.spawned && !e.ash) add(e.id, 'beaten'); if (e.unmet) add(e.id, 'met'); } // one spawned is met, never beaten (D-720)
+    if (e.type === 'make' && trophyOf(e.id)) entry(trophyOf(e.id)).trophy = true;
   }
   return next;
 }
@@ -48,9 +53,21 @@ export const FIGHT_AT = 3;
 // One of a kind, the warden, needs only its `fightAt`, 1 (H-46, D-874)
 export const fightAt = (id) => get(id)?.fightAt ?? FIGHT_AT;
 export const fightHint = (beaten, at = FIGHT_AT) => (beaten ? `Beat ${at - beaten} more to learn how to fight it.` : `Beat ${at} to learn how to fight it.`);
+// § trophy: on a page whose creature has one (D-466, D-1028), under its own gold heading: before
+// one is beaten a grey hint, then in grey where it is made and from what, and once made,
+// in light words, the page done (D-1032). No `trophy` for a creature with none yet.
+export const TROPHY_HEADING = 'Its trophy';
+export const TROPHY_HINT = 'Beat one to learn its trophy.';
+const listed = (of) => Object.entries(of).map(([at, n]) => `${n} ${get(at).name}`);
+const andList = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}` : xs[0]);
+export const trophyToMake = (item) => `Make the ${get(item).name} at the workbench, from ${andList(listed(get(item).bench.of))}.`;
+export const trophyMade = (item) => `The ${get(item).name}, made. This page is done.`;
+function trophyText(c, n, known) {
+  return { made: !!n.trophy, text: n.trophy ? trophyMade(c.trophy) : known ? trophyToMake(c.trophy) : TROPHY_HINT };
+}
 export function pageOf(book, id) {
   const c = get(id), n = { met: 0, beaten: 0, ...book[id] }, known = n.beaten > 0, at = fightAt(id), skilled = n.beaten >= at;
-  return { id, name: c.name, counts: countsText(n), known, acts: known ? c.acts : HINT, skilled, fights: skilled ? c.fights : fightHint(n.beaten, at) };
+  return { id, name: c.name, counts: countsText(n), known, acts: known ? c.acts : HINT, skilled, fights: skilled ? c.fights : fightHint(n.beaten, at), ...(c.trophy && { trophy: trophyText(c, n, known) }) };
 }
 // The picked row's index kept inside the rows there are, d steps on (Up -1, Down +1)
 export const movePickRow = (book, pick, d) => Math.max(0, Math.min(bestiaryRows(book).length - 1, pick + d));
@@ -64,5 +81,6 @@ export function bestiaryWords(book, pick = 0) {
 }
 export function pageWords(book, id) {
   const p = pageOf(book, id);
-  return `Journal, Bestiary, ${p.name}. ${p.counts}. ${p.acts} ${FIGHT_HEADING}: ${p.fights} Esc or the close button goes back to the Bestiary.`;
+  const trophy = p.trophy ? ` ${TROPHY_HEADING}: ${p.trophy.text}` : '';
+  return `Journal, Bestiary, ${p.name}. ${p.counts}. ${p.acts} ${FIGHT_HEADING}: ${p.fights}${trophy} Esc or the close button goes back to the Bestiary.`;
 }

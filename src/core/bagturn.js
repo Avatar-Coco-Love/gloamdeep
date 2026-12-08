@@ -83,10 +83,11 @@ export function makeAt(state, id) {
   if (isFitted(state, id) || isWorn(state, id) || state.tool === id || inBag) return say(state, get(id).full);
   if (!canPay(state, recipe.of)) return say(state, recipe.short);
   const { of, kept } = thrift(state, recipe.of), { bag: paid, stashes } = payNear(state, of);
-  if (get(id).tool && !state.tool) return endTurn(state, keptSay({ ...passTurn(state), bag: paid, stashes, tool: id }, kept, recipe.says));
+  const made = (s) => note(s, 'make', { id }); // for the Bestiary: a trophy made (D-1032)
+  if (get(id).tool && !state.tool) return endTurn(state, keptSay(made({ ...passTurn(state), bag: paid, stashes, tool: id }), kept, recipe.says));
   const bag = bagAdd(paid, id, undefined, bagSize(state));
   if (!bag) return say(state, state.bag.some((s) => s.id === id) ? get(id).full : 'bagFull');
-  return endTurn(state, keptSay({ ...passTurn(state), bag, stashes }, kept, recipe.says));
+  return endTurn(state, keptSay(made({ ...passTurn(state), bag, stashes }), kept, recipe.says));
 }
 // § grow: the Pouch takes a bag of `grows.from` slots to `grows.to`, the Big Bag 9 to 12,
 // a turn passing, with its line; one already that big says its `full` line, and one too

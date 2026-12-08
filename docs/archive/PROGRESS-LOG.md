@@ -2,6 +2,7 @@
 
 Entries moved out of `docs/PROGRESS.md`, newest first.
 
+- **2026-12-07, 0.3.466, DECISIONS.md trimmed.** D-1029. Docs only.
 - **2026-12-07, 0.3.465, The Lampeater Jar.** D-1028.
   Playtest: https://claude.ai/artifact/2jv2rdaNwm8DTcK11B8g51
 - **2026-12-06, 0.3.464, The Lampeater's Gloam Pearl.** D-1028.

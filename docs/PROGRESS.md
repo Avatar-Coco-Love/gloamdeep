@@ -4,12 +4,12 @@
 holds one item, and the log keeps only the last 3 entries. Older entries
 go to the top of `archive/PROGRESS-LOG.md`.
 
-**Version:** 0.3.468 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
+**Version:** 0.3.469 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
 (D-528)
 
 ## Next up
-3.05's last step (D-1028): the Lampeater's Bestiary page done, now that
-its pearl falls and its jar is made (`planning/3-CREATURES.md`).
+`ROADMAP.md`'s 6: 3.02 A boss field in the registry (nothing seen
+changes; `planning/3-CREATURES.md`). 3.05 is done (D-1032).
 
 ## Waiting on the owner
 - Delete the branch `claude/gloamdeep-health-check-2-5uv4gm` on GitHub
@@ -41,7 +41,8 @@ later are in `RESEARCH-2.md` (D-699) and `RESEARCH-PLANNING.md`, and the
 owner's wish list in `RESEARCH.md`.
 
 ## Log (last 3)
+- **2026-12-08, 0.3.469, The Lampeater's page done.** D-1032.
+  Playtest: https://claude.ai/artifact/MgY5YeveezhFMxgMdvHVDx
 - **2026-12-08, 0.3.468, Nori's bugs fixed.** D-1031.
   Playtest: https://claude.ai/artifact/BvVsKoWrVEHf73zbzD8bcg
 - **2026-12-08, 0.3.467, Nori's playtest logged.** D-1030. Docs only.
-- **2026-12-07, 0.3.466, DECISIONS.md trimmed.** D-1029. Docs only.
