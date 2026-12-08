@@ -2,6 +2,8 @@
 
 Entries moved out of `docs/PROGRESS.md`, newest first.
 
+- **2026-12-06, 0.3.464, The Lampeater's Gloam Pearl.** D-1028.
+  Playtest: https://claude.ai/artifact/5HLmpN7ui4C3BmtG2WBKhi
 - **2026-12-06, 0.3.463, The hero at the Lampeater's door.** D-1027.
   Playtest: https://claude.ai/artifact/K7vtboCFebZrZuvzhKR3v2
 - **2026-11-28, 0.3.462, A lighter restart.** D-1026. No playtest:

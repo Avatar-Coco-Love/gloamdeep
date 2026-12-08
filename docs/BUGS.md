@@ -55,3 +55,45 @@ the fall; a save made during the cutscene never plays it again.
 ## Found at the roadmap's steps
 
 None open.
+
+## Found by Nori's playtest (D-1030)
+
+Nori, Cody's assistant, played 0.3.466 on the web in a desktop browser,
+mouse and keyboard, over three sessions, 2026-12-08. Of the 16 notes,
+these four look real. None is confirmed in a browser yet. Which to fix,
+and when, is the owner's pick.
+
+**B-015 · 2026-12-08 · Keys stop working**
+Movement keys and bump attacks do nothing. On depth 5, about 55 Space
+presses next to enemies changed nothing; opening and closing the map
+brought it back. In the Lampeater fight, one click on the picture did.
+Seen in all three sessions. Likely cause, read in `src/input/input.js`:
+Space goes to a button that has focus (the map button, a Dev Tools
+button) instead of waiting, and the arrows move the Dev Tools oil slider
+while it has focus.
+
+**B-016 · 2026-12-08 · Clicking MAKE in the bag walks the hero**
+Clicking the MAKE tab's label closes the bag, and the click walks the
+hero (the turns went from 174 to 184). The Tab key switches tabs fine.
+
+**B-017 · 2026-12-08 · Esc on the map opens the pause menu**
+Esc with the map open goes to the Paused screen, and Esc then only
+switches between the two. Only Resume gets back to the game.
+
+**B-018 · 2026-12-08 · The map is blank on a new journey**
+No hero dot and no ground on the map until the first move.
+
+Seen but not confirmed, maybe the way the bot's browser runs: the
+picture a step behind the text after a key, worst after chopping and
+picking up; the Lampeater fight looking frozen after "The Lampeater
+breathes on a brazier", one step a key while turns and oil go on; a
+lower frame rate lighting its braziers; settings rows missing mouse
+clicks; lines such as "It crashes down. Wood for the bag." shown about
+20 times, and "You go up the stairs." staying and coming back; carried
+counts not matching what was picked up; the map button gone in the
+Lampeater fight; the Dev Tools panel staying open after a floor change,
+and closing only on a second click. Thought as meant: the Journal's
+Records count the whole profile, not the journey (Beaten 1, the steps,
+the time); "Deepest, depth 0" and the waystone quest's line on every
+depth after a Dev Tools jump. Small, Claude's: six canvas warnings
+("willReadFrequently", `src/render/creatures.js:45`) and no favicon.

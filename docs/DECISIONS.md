@@ -91,3 +91,9 @@ kept in `RESEARCH-3.md`, to `archive/DECISIONS-SURFACE.md`; D-980, its
 rule in `CLAUDE.md`, and D-995, the eighteenth audit, early (offered
 too: left for the audit at 0.3.473), to `archive/DECISIONS-AUDITS.md`.
 Nothing in the game changed.
+
+**D-1030 · 2026-12-08 · Nori's playtest logged** (the owner's pick, the
+recommended one; offered too: look into the lost keys first, check all
+16 in a browser first, leave it) Nori's notes from playing 0.3.466 go in
+`BUGS.md`: the four that look real as B-015 to B-018, the rest in a
+"seen but not confirmed" line. Nothing in the game changed.
