@@ -410,7 +410,11 @@ export function createFrame(app, ui) {
     }
     const [heroX, heroY, heroSize] = onLayer(sx - cam.x, sy - cam.y, TILE);
     if (!CARDS.has(app.screen)) textLine.draw(hc, line, t, still(), { x: heroX, y: heroY, size: heroSize }); // over a card instead, below; above the hero, not over it (H-75)
-    if (line !== app.spokenLine) { app.spokenLine = line; if (line) spoken.textContent = line.text; }
+    if (line !== app.spokenLine) { // a faded line's words go too, but a card's own words stay (D-670)
+      if (line) spoken.textContent = line.text;
+      else if (app.spokenLine && spoken.textContent === app.spokenLine.text) spoken.textContent = '';
+      app.spokenLine = line;
+    }
     lanternButton.show(state.lit); quickSlot.show(flasksIn(state.bag), state.float); sleepButton.show(app.screen === 'play' && !fall && sleepsOut(app.state)); boonButton.show(app.screen === 'play' && !fall && !!app.boonHere && offersBoons(app.state)); leapButton.show(app.screen === 'play' && !fall && !!app.state.leap, !!app.leapReady); // Leap learnt on this journey (D-962) // the rune on the home plate after arriving (B-007) // the moon outside at night (D-758) // WAIT or PULL while a line is out (D-612)
     if (!CLEAR_OVER.has(app.screen)) veilAround();
     cards.overPlay(state, line, t, cam);

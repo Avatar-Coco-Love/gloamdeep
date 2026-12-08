@@ -13,6 +13,19 @@ const SWIPE_PX = 24; // a finger moving this far (CSS px) is a swipe, not a tap
 const DRAG_PX = 8; // on a grid that scrolls, this far starts a drag (D-1011)
 const HOLD_MS = 250; // a still finger held this long walks to the tile under it, as a tap does (D-408)
 
+// § focus (B-015): in play, Space, Enter, the arrows and WASD never stay with a button or the dev
+// oil slider the mouse left focused, nor Space and the arrows with a round button reached with
+// Tab: it lets go of the focus and the key is the game's. A dev tool reached with Tab keeps them,
+// Space pressing it and the arrows moving the slider (H-38); Enter still presses a round button
+// reached with Tab. Text boxes keep every key. el: the key's target; key: ev.key, lower case;
+// clicked: true when a press focused it, not Tab (Chrome counts a clicked slider as :focus-visible
+// once an arrow moves it, so the press is watched instead).
+const LOOSE = { closest: () => null }; // a key's target once its focus is let go
+export function letsGo(el, key, playing, clicked) {
+  if (!playing || !el?.closest?.('button, input[type=range]')) return false;
+  return clicked || (key !== 'enter' && !el.closest('#dev-panel, #dev-button'));
+}
+
 // onHover(x, y) as the mouse moves with no button down (D-604); onDir(dir, how) for keys and swipes, how being 'swipe' for a swipe (the Swipe switch, D-189, D-408); onPoint(x, y, held) for taps, and
 // once for a finger or button held still, held then true, in game pixels; onHold([x, y]) as a held
 // finger slides, and onHold(null) when it lifts (Tap: Step keeps stepping toward it, D-449);
@@ -27,28 +40,36 @@ const HOLD_MS = 250; // a still finger held this long walks to the tile under it
 // sideways move is still a swipe, but an up or down one reports onScroll('move', x, y, t) as it goes and
 // onScroll('up', x, y, t) when it lifts; onScroll('down', ...) as it presses, and onScroll('let', ...) for
 // a lift with no drag, a tap then only where that returns false (a touch that stopped a glide isn't one).
+// playing() true in play, where the game's keys never stay with a button or slider (B-015); holds() by default, true only there.
 // kind() the way of playing last used: 'touch', 'mouse' or 'keyboard' (How to play opened on it, D-193, till Basics came first, D-507).
-export function createInput(area, canvas, { onDir, onPoint, onHover = () => {}, onHold = () => {}, onLantern, onLeap = () => {}, onWait, onChoose, onPause, onMap, onBag, onFloor, onType, onTab, onWheel = () => false, grabs = () => false, onScroll = () => false, holds = () => true, repeats = () => true, guarded = () => false }) {
+export function createInput(area, canvas, { onDir, onPoint, onHover = () => {}, onHold = () => {}, onLantern, onLeap = () => {}, onWait, onChoose, onPause, onMap, onBag, onFloor, onType, onTab, onWheel = () => false, grabs = () => false, onScroll = () => false, holds = () => true, repeats = () => true, guarded = () => false, playing = holds }) {
   let kind = 'touch'; // phone first, until something is pressed
+  // § what focused it (B-015): a press, or a key such as Tab
+  let pressing = false, clicked = null;
+  addEventListener('pointerdown', () => { pressing = true; }, true);
+  addEventListener('keydown', () => { pressing = false; }, true);
+  addEventListener('focusin', (ev) => { clicked = pressing ? ev.target : null; });
   addEventListener('keydown', (ev) => {
     if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
     kind = 'keyboard'; setWay(kind);
     const key = ev.key.toLowerCase(), dir = KEYS[key];
-    if ((/^[0-9a-z]$/.test(key) || key === 'backspace') && !ev.target.closest('input')) {
+    let at = ev.target; // where the key goes: nowhere in particular once its focus is let go (B-015)
+    if ((dir || key === ' ' || key === 'enter') && letsGo(at, key, playing(), at === clicked)) { at.blur(); at = LOOSE; }
+    if ((/^[0-9a-z]$/.test(key) || key === 'backspace') && !at.closest('input')) {
       if (onType(key)) { ev.preventDefault(); return; }
       if (/^[0-9rtb]$/.test(key) || key === 'backspace') return;
     }
     if (key === 'l' && !ev.repeat) { ev.preventDefault(); onLantern(); return; }
     if (key === 'j' && !ev.repeat) { ev.preventDefault(); onLeap(); return; }
     if ((key === 'escape' || key === 'p') && !ev.repeat) { ev.preventDefault(); onPause(); return; }
-    if (key === 'm' && !ev.repeat && !ev.target.closest('input')) { ev.preventDefault(); onMap(); return; }
-    if (key === 'i' && !ev.repeat && !ev.target.closest('input')) { ev.preventDefault(); onBag(); return; }
-    if (key === 'tab' && !ev.shiftKey && !ev.target.closest('button, input') && onTab()) { ev.preventDefault(); return; }
+    if (key === 'm' && !ev.repeat && !at.closest('input')) { ev.preventDefault(); onMap(); return; }
+    if (key === 'i' && !ev.repeat && !at.closest('input')) { ev.preventDefault(); onBag(); return; }
+    if (key === 'tab' && !ev.shiftKey && !at.closest('button, input') && onTab()) { ev.preventDefault(); return; }
     const way = { '<': 'up', pageup: 'up', '>': 'down', pagedown: 'down' }[key];
-    if (way && !ev.target.closest('input')) { ev.preventDefault(); onFloor(way); return; }
-    if (key === 'enter' && !ev.repeat && !ev.target.closest('button, input')) { ev.preventDefault(); onChoose(); return; }
-    if (key === ' ' && !ev.target.closest('button')) { ev.preventDefault(); if (!ev.repeat || repeats()) onWait(); return; } // Space on a focused button presses it
-    if (!dir || (key.startsWith('arrow') && ev.target.type === 'range')) return; // arrows on the dev oil slider move it
+    if (way && !at.closest('input')) { ev.preventDefault(); onFloor(way); return; }
+    if (key === 'enter' && !ev.repeat && !at.closest('button, input')) { ev.preventDefault(); onChoose(); return; }
+    if (key === ' ' && !at.closest('button')) { ev.preventDefault(); if (!ev.repeat || repeats()) onWait(); return; } // Space on a focused button presses it
+    if (!dir || (key.startsWith('arrow') && at.type === 'range')) return; // arrows on the dev oil slider move it
     ev.preventDefault();
     onDir(dir);
   });

@@ -63,14 +63,14 @@ mouse and keyboard, over three sessions, 2026-12-08. Of the 16 notes,
 these four look real. None is confirmed in a browser yet. Which to fix,
 and when, is the owner's pick.
 
-**B-015 · 2026-12-08 · Keys stop working**
-Movement keys and bump attacks do nothing. On depth 5, about 55 Space
-presses next to enemies changed nothing; opening and closing the map
-brought it back. In the Lampeater fight, one click on the picture did.
-Seen in all three sessions. Likely cause, read in `src/input/input.js`:
-Space goes to a button that has focus (the map button, a Dev Tools
-button) instead of waiting, and the arrows move the Dev Tools oil slider
-while it has focus.
+Checked in a browser at 0.3.468 (D-1031): B-015 and B-018 fixed there,
+kept in `archive/BUGS-FIXED.md`. B-016 and B-017 did not happen, at five
+window sizes and by key and click; an Esc sent twice would give B-017.
+Of the unconfirmed notes, the repeated lines were the hidden
+screen-reader text keeping old words (fixed), and the canvas warnings
+and favicon are fixed; the picture a step behind, the frozen-looking
+fight, the counts, the settings rows and the Dev Tools panel did not
+happen; the map button is hidden in the fight on purpose (D-1004).
 
 **B-016 · 2026-12-08 · Clicking MAKE in the bag walks the hero**
 Clicking the MAKE tab's label closes the bag, and the click walks the
@@ -79,9 +79,6 @@ hero (the turns went from 174 to 184). The Tab key switches tabs fine.
 **B-017 · 2026-12-08 · Esc on the map opens the pause menu**
 Esc with the map open goes to the Paused screen, and Esc then only
 switches between the two. Only Resume gets back to the game.
-
-**B-018 · 2026-12-08 · The map is blank on a new journey**
-No hero dot and no ground on the map until the first move.
 
 Seen but not confirmed, maybe the way the bot's browser runs: the
 picture a step behind the text after a key, worst after chopping and

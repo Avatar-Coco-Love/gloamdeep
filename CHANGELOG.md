@@ -24,6 +24,15 @@ Entry format:
 - Decisions: D-008. Questions closed: Q-001.
 ```
 
+## 0.3.468 (2026-12-08)
+- Fixed: keys no longer stop working. After clicking a round button or
+  a Dev Tools control, Space, Enter, the arrows and WASD go to the game
+  again; Space on a round button reached with Tab waits a turn.
+- Fixed: the map shows the start room at once on a new journey.
+- Fixed: the browser tab shows a small lit lantern, and old lines no
+  longer stay in the page's hidden text after they fade.
+- Decisions: D-1031. Bugs fixed: B-015, B-018.
+
 ## 0.3.467 (2026-12-08)
 - Nori's playtest is logged: four bugs found there to look into, among
   them keys that stop working. Nothing in the game changed.
@@ -34,13 +43,3 @@ Entry format:
   for word, the planning run's five to their own page. Nothing in the
   game changed.
 - Decisions: D-1029.
-
-## 0.3.465 (2026-12-07)
-- Make the Lampeater Jar at the workbench, the last slot on its BUILD
-  tab, from 1 Gloam Pearl, 2 Mimic Glass and 1 Wood: a stoppered glass
-  jar on a wooden foot, a little pool of gloam inside and the
-  Lampeater's two pink eyes. You carry one, and the peddler won't buy it.
-- Set it down on the surface as you do the shelf. Its eyes glow softly
-  pink in the dark. Bump it and it asks "Deconstruct jar?" with "Its
-  eyes still follow you."; Yes puts it back in your bag.
-- Decisions: D-1028, its second step.

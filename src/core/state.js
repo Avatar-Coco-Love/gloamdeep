@@ -1,7 +1,8 @@
 // § state: the game state and the world it begins as, and the small helpers every
 // part of the turn rules shares (split from turn.js at the 0.2.123 audit, D-362).
 import { beginPlace, PLACES } from './room.js';
-import { blankMemory } from './fog.js';
+import { blankMemory, rememberAll } from './fog.js';
+import { inDaylight } from './daytime.js';
 import { OIL, burnOil } from './oil.js';
 import { fresh } from './events.js';
 import { burnOf } from './parts.js';
@@ -63,10 +64,11 @@ export function makeWorld(first = 'first', seed = 1, mode = 'normal') {
 // § new journey (D-735): the world begun at the start `id` (starts.js): its room the seed's pick
 // from the start's row, never the cave mouth's, the hero on its tile, the lantern as the start
 // says. `home` is that room as it began, where a fall wakes with no bed nor woken waystone (D-737).
+// Its daylight remembered at once (D-209), so the map shows the start before a first frame (B-018).
 export function newJourney(seed = 1, mode = 'normal', id = START) {
   const s = STARTS[id], place = startRoom(seed, s), w = makeWorld(place, seed, mode);
-  const hero = startTile(w, s);
-  return { ...w, start: id, lit: s.lit, hero, home: { ...w.home, hero } };
+  const hero = startTile(w, s), begun = { ...w, start: id, lit: s.lit, hero, home: { ...w.home, hero } };
+  return inDaylight(begun) ? rememberAll(begun) : begun;
 }
 // The start's room: one of its row's, the seed picking, the mouth's room left out (D-733)
 export function startRoom(seed, s = STARTS[START]) {

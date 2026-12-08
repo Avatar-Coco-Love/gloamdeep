@@ -4,6 +4,16 @@ Moved unchanged from `CHANGELOG.md`: 0.3.0 at 0.3.18, 0.3.1 at 0.3.19, 0.3.2 at 
 From 0.3.33 on, `tools/release.js` moves each version here once 3 newer ones are in `CHANGELOG.md` (D-572).
 Newest first. Grep for a version; never read this whole.
 
+## 0.3.465 (2026-12-07)
+- Make the Lampeater Jar at the workbench, the last slot on its BUILD
+  tab, from 1 Gloam Pearl, 2 Mimic Glass and 1 Wood: a stoppered glass
+  jar on a wooden foot, a little pool of gloam inside and the
+  Lampeater's two pink eyes. You carry one, and the peddler won't buy it.
+- Set it down on the surface as you do the shelf. Its eyes glow softly
+  pink in the dark. Bump it and it asks "Deconstruct jar?" with "Its
+  eyes still follow you."; Yes puts it back in your bag.
+- Decisions: D-1028, its second step.
+
 ## 0.3.464 (2026-12-06)
 - Beating the Lampeater now leaves a Gloam Pearl too, always, on the
   tile beside Leap's find: a bead of its deep violet gloam with one pink
