@@ -4,7 +4,7 @@
 holds one item, and the log keeps only the last 3 entries. Older entries
 go to the top of `archive/PROGRESS-LOG.md`.
 
-**Version:** 0.3.466 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
+**Version:** 0.3.467 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
 (D-528)
 
 ## Next up
@@ -19,6 +19,8 @@ its pearl falls and its jar is made (`planning/3-CREATURES.md`).
   each step (D-972).
 - Any time: a sound for the vault door and the rune wall opening (D-895,
   D-929); sound on an older iPhone, when one is to hand (H-22, D-868).
+- Which of Nori's bugs to fix, and when: B-015 to B-018 in `BUGS.md`
+  (D-1030).
 - Every other open question, each at its own time or step: `OPEN-QUESTIONS*.md`
   (the full list moved to `archive/PROGRESS-LOG.md`, D-981).
 - Claude's small picks since 0.3.462 are listed in each PR and handoff;
@@ -39,8 +41,7 @@ later are in `RESEARCH-2.md` (D-699) and `RESEARCH-PLANNING.md`, and the
 owner's wish list in `RESEARCH.md`.
 
 ## Log (last 3)
+- **2026-12-08, 0.3.467, Nori's playtest logged.** D-1030. Docs only.
 - **2026-12-07, 0.3.466, DECISIONS.md trimmed.** D-1029. Docs only.
 - **2026-12-07, 0.3.465, The Lampeater Jar.** D-1028.
   Playtest: https://claude.ai/artifact/2jv2rdaNwm8DTcK11B8g51
-- **2026-12-06, 0.3.464, The Lampeater's Gloam Pearl.** D-1028.
-  Playtest: https://claude.ai/artifact/5HLmpN7ui4C3BmtG2WBKhi

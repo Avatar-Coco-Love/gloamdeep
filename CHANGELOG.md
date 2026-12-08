@@ -24,6 +24,11 @@ Entry format:
 - Decisions: D-008. Questions closed: Q-001.
 ```
 
+## 0.3.467 (2026-12-08)
+- Nori's playtest is logged: four bugs found there to look into, among
+  them keys that stop working. Nothing in the game changed.
+- Decisions: D-1030.
+
 ## 0.3.466 (2026-12-07)
 - DECISIONS.md is trimmed: finished decisions move to the archive word
   for word, the planning run's five to their own page. Nothing in the
@@ -39,10 +44,3 @@ Entry format:
   pink in the dark. Bump it and it asks "Deconstruct jar?" with "Its
   eyes still follow you."; Yes puts it back in your bag.
 - Decisions: D-1028, its second step.
-
-## 0.3.464 (2026-12-06)
-- Beating the Lampeater now leaves a Gloam Pearl too, always, on the
-  tile beside Leap's find: a bead of its deep violet gloam with one pink
-  glint. Step on it to take it. The peddler won't buy it: it is kept for
-  the Lampeater's trophy, the next step.
-- Decisions: D-1028. D-1024 moved to the archive, word for word.

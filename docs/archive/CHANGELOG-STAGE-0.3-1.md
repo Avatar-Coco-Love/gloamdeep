@@ -4,6 +4,13 @@ Moved unchanged from `CHANGELOG.md`: 0.3.0 at 0.3.18, 0.3.1 at 0.3.19, 0.3.2 at 
 From 0.3.33 on, `tools/release.js` moves each version here once 3 newer ones are in `CHANGELOG.md` (D-572).
 Newest first. Grep for a version; never read this whole.
 
+## 0.3.464 (2026-12-06)
+- Beating the Lampeater now leaves a Gloam Pearl too, always, on the
+  tile beside Leap's find: a bead of its deep violet gloam with one pink
+  glint. Step on it to take it. The peddler won't buy it: it is kept for
+  the Lampeater's trophy, the next step.
+- Decisions: D-1028. D-1024 moved to the archive, word for word.
+
 ## 0.3.463 (2026-12-06)
 - The Lampeater has 20 hearts, not 12, tuned for a hero who reaches it
   as a steady explorer: LV 7, 8 hearts, a Spear, a Shell Vest and the

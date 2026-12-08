@@ -6,6 +6,10 @@
 // tools/release.js once a newer version is in (D-982); stage 0.2's are in history-0.2.js and its split
 // files.
 export const HISTORY_03 = [
+  { v: '0.3.467', date: '2026-12-08', title: 'Nori\'s playtest logged', lines: [
+    "Nori's playtest is logged: four bugs found there to look into, among them keys that stop working. Nothing in the game changed.",
+    "Decisions: D-1030.",
+  ] },
   { v: '0.3.466', date: '2026-12-07', title: 'DECISIONS.md trimmed', lines: [
     "DECISIONS.md is trimmed: finished decisions move to the archive word for word, the planning run's five to their own page. Nothing in the game changed.",
     "Decisions: D-1029.",
