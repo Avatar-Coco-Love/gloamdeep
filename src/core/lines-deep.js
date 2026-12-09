@@ -71,6 +71,7 @@ export const DEEP_LINES = {
   leapFindLook: { texts: ['A mark glows where it fell.'], warn: false }, // Leap's find, looked at (D-992, Claude's draft)
   floorGives: { text: 'The floor gives way.', warn: false }, // first near the stairs once it is beaten: the stones fall into the gap, the room shaking (Q-113, D-964); kept, unused (D-967)
   levelLeap: { text: 'Level {n}. You learn Leap.', warn: false }, // a level reached on the blow that beats it (D-962)
+  levelFade: { text: 'Level {n}. It fades. Something glows.', warn: false }, // a level reached on the blow that beats it: its end's line kept with the level's, as levelLeap, "It" for the Lampeater to fit the strip (D-1014, D-1033)
   gapBump: { text: "Too wide to step. More lies beyond.", warn: false }, // walking into a gap, free (D-963); kept with the Gap (D-967); before a cache, depths 5 to 8 (D-968); before Leap, its hint of the place beyond (D-969)
   gapLeap: { text: 'Too wide to step. Leap it.', warn: false }, // walking into a gap once Leap is learnt, free (D-969)
   leapWhich: { text: 'Leap which way?', warn: false }, // the Leap button pressed, waiting for a way (D-962)

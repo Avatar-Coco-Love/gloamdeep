@@ -4,6 +4,11 @@ Moved unchanged from `CHANGELOG.md`: 0.3.0 at 0.3.18, 0.3.1 at 0.3.19, 0.3.2 at 
 From 0.3.33 on, `tools/release.js` moves each version here once 3 newer ones are in `CHANGELOG.md` (D-572).
 Newest first. Grep for a version; never read this whole.
 
+## 0.3.467 (2026-12-08)
+- Nori's playtest is logged: four bugs found there to look into, among
+  them keys that stop working. Nothing in the game changed.
+- Decisions: D-1030.
+
 ## 0.3.466 (2026-12-07)
 - DECISIONS.md is trimmed: finished decisions move to the archive word
   for word, the planning run's five to their own page. Nothing in the

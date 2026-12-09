@@ -46,11 +46,10 @@ owner's pick at its step. The fixes offered are Claude's and the hunt's,
 the first one recommended. F-10 is fixed in 0.3.438 (D-1001), F-9 in
 0.3.439 (D-1003), both kept in `archive/BUGS-FIXED.md`.
 
-Seen but not confirmed: a beating blow that also brings a level shows
-"Level N." in place of "The Lampeater fades. Something glows."
-(`endturn.js:54`; the test allows it, maybe as meant); poison taking the
-last heart on the step that picks up the find may open the card over
-the fall; a save made during the cutscene never plays it again.
+Its three "seen but not confirmed" notes were checked at 0.3.470
+(D-1033): the first two were real and are fixed, kept word for word in
+`archive/BUGS-FIXED.md`; the third, a save during the cutscene, is
+meant (D-1014).
 
 ## Found at the roadmap's steps
 

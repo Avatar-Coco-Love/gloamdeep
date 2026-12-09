@@ -31,7 +31,13 @@ test('the Lampeater always leaves it where it fell, whatever the seed, and says 
     assert.ok(s.items.some((it) => it.id === 'leapFind' && it.x === LAMPEATER_AT.x && it.y === LAMPEATER_AT.y), `seed ${seed}`);
     assert.ok(sealed(s));
   }
-  assert.ok(['lampeaterDie', 'levelUp'].includes(beaten().line.id));
+  assert.ok(['lampeaterDie', 'levelFade'].includes(beaten().line.id)); // a level on the blow keeps its end's line (D-1033)
+});
+
+test('a level reached on the beating blow says both on one line (D-1033)', () => {
+  const s = beaten();
+  assert.equal(s.line.id, 'levelFade');
+  assert.ok(s.events.some((e) => e.type === 'level') && s.events.some((e) => e.type === 'fade'));
 });
 
 test('stepped on, it is used up: Leap learnt, a learn event, nothing in the bag, the door still sealed', () => {
