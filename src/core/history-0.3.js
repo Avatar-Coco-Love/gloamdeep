@@ -6,6 +6,12 @@
 // tools/release.js once a newer version is in (D-982); stage 0.2's are in history-0.2.js and its split
 // files.
 export const HISTORY_03 = [
+  { v: '0.3.470', date: '2026-12-09', title: 'Three Lampeater bugs checked', lines: [
+    "Fixed: when the blow that beats the Lampeater also brings a level, its cutscene now ends on \"Level 2. It fades. Something glows.\", not only the level's line.",
+    "Fixed: if poison takes your last heart on the step that picks up Leap, Leap's card now waits until you wake from the fall, instead of opening over it.",
+    "Checked, kept as meant: a save made during the Lampeater's end cutscene doesn't play it again (D-1014).",
+    "Decisions: D-1033.",
+  ] },
   { v: '0.3.469', date: '2026-12-08', title: 'The Lampeater\'s page done', lines: [
     "The Lampeater's Bestiary page is done: under How to fight it, a new gold heading, Its trophy, says in grey where to make the Lampeater Jar and from what. Once you make the jar it says \"The Lampeater Jar, made. This page is done.\", for good.",
     "Decisions: D-1032.",

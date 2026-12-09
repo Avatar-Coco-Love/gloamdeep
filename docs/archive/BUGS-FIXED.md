@@ -3,6 +3,15 @@
 Bugs from `docs/BUGS.md`, moved here word for word once fixed (D-852),
 newest first, each with the version that fixed it. Grep only.
 
+Fixed in 0.3.470 (D-1033), the eighteenth audit's notes; the third, a
+save during the cutscene, is meant (D-1014):
+
+Seen but not confirmed: a beating blow that also brings a level shows
+"Level N." in place of "The Lampeater fades. Something glows."
+(`endturn.js:54`; the test allows it, maybe as meant); poison taking the
+last heart on the step that picks up the find may open the card over
+the fall; a save made during the cutscene never plays it again.
+
 Fixed in 0.3.468 (D-1031):
 
 **B-015 · 2026-12-08 · Keys stop working**

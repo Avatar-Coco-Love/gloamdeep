@@ -4,7 +4,7 @@
 holds one item, and the log keeps only the last 3 entries. Older entries
 go to the top of `archive/PROGRESS-LOG.md`.
 
-**Version:** 0.3.469 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
+**Version:** 0.3.470 · **Stage:** 0.3, the world (D-168); 0.3.x from 0.3.0
 (D-528)
 
 ## Next up
@@ -23,6 +23,8 @@ changes; `planning/3-CREATURES.md`). 3.05 is done (D-1032).
   a browser (D-1031): seen again by you or Nori? If not, close them.
 - Every other open question, each at its own time or step: `OPEN-QUESTIONS*.md`
   (the full list moved to `archive/PROGRESS-LOG.md`, D-981).
+- D-1033's picks: the line "Level {n}. It fades. Something glows."
+  and Leap's card after a fall, not skipped; change either with a line.
 - Claude's small picks since 0.3.462 are listed in each PR and handoff;
   change any with a line (D-1026).
 
@@ -41,8 +43,9 @@ later are in `RESEARCH-2.md` (D-699) and `RESEARCH-PLANNING.md`, and the
 owner's wish list in `RESEARCH.md`.
 
 ## Log (last 3)
+- **2026-12-09, 0.3.470, Three Lampeater bugs checked.** D-1033.
+  Playtest: https://claude.ai/artifact/PqMLdRDaMemYSes92mkWzj
 - **2026-12-08, 0.3.469, The Lampeater's page done.** D-1032.
   Playtest: https://claude.ai/artifact/MgY5YeveezhFMxgMdvHVDx
 - **2026-12-08, 0.3.468, Nori's bugs fixed.** D-1031.
   Playtest: https://claude.ai/artifact/BvVsKoWrVEHf73zbzD8bcg
-- **2026-12-08, 0.3.467, Nori's playtest logged.** D-1030. Docs only.

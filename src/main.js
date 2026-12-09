@@ -225,6 +225,7 @@ Object.assign(app, {
   fall: null, // { from, lieAt, darkAt, mid, end, ends } after a fall, until the hero wakes (D-234); `ends` after a Hardcore one (D-344)
   rise: null, // { x, y, start } as the arena's way in seals: its door rising out of the floor (D-957)
   cutscene: null, // { start, door, boss } the Lampeater's cutscene, the first seal of a journey (Q-112, D-957)
+  learnAfter: null, // true while Leap's card waits for the hero to wake from a fall on the step that learnt it (D-1033)
 });
 const ALERT_MS = 900;
 const HIT_FLASH_MS = 140, SHAKE_MS = 120; // the study's (study line 470)
@@ -333,7 +334,8 @@ function tryStep(dir) {
   // Experience earned shows as it rises over the hero; after stairs, once the new room shows (D-245)
   if (state.xp > before.xp || has(events, 'fang')) app.gain = { n: state.xp - before.xp, at: (app.travel?.trip ? app.travel.end : app.travel?.mid) ?? (app.cutscene?.end ? app.cutscene.start + END.end : performance.now()), heart: has(events, 'fang') }; // and a heart back from the Fang Charm (D-809)
   // Stepping onto the woken home plate with no boon held offers the boon card (D-596); the step that wakes it only wakes it (D-603)
-  if (has(events, 'learn')) { app.walk = app.padDir = app.hold = app.queued = null; screens.show('ability'); } // Leap's find stepped on: its card (D-992)
+  if (has(events, 'learn') && fell) app.learnAfter = true; // poison took the last heart on that step: the card waits till the hero wakes (D-1033)
+  else if (has(events, 'learn')) { app.walk = app.padDir = app.hold = app.queued = null; screens.show('ability'); } // Leap's find stepped on: its card (D-992)
   else if (!went && !fell && stepOffersBoons(before, state)) { app.walk = null; screens.openBoons(); }
   else if ((went || fell) && offersBoons(state)) app.boonHere = true; // arriving on it by travel or a fall: the boon button, not the card (B-007)
   else if (!offersBoons(state)) app.boonHere = false; // stepped off, or a boon taken: the button goes
@@ -434,7 +436,7 @@ const sleepButton = createSleepButton(hudCanvas, { onSleep: () => { if (app.scre
 // The hero and room shown afresh, with nothing moving, after the state is replaced
 function freshView() {
   snap(app.state.hero);
-  app.queued = app.nudge = app.hit = app.spark = app.sunk = app.crawl = app.jab = app.beam = app.kindle = app.bitten = app.quake = app.drunk = app.poisonHurt = app.travel = app.fall = app.gain = app.boonHere = app.rise = app.cutscene = app.leapArc = null; app.leapReady = false; foeShown = new Map();
+  app.queued = app.nudge = app.hit = app.spark = app.sunk = app.crawl = app.jab = app.beam = app.kindle = app.bitten = app.quake = app.drunk = app.poisonHurt = app.travel = app.fall = app.gain = app.boonHere = app.rise = app.cutscene = app.leapArc = app.learnAfter = null; app.leapReady = false; foeShown = new Map();
   frame.redraw(); rememberedAt = rememberedSeen = null;
 }
 // § arrow pad: a press ends a walk and steps at once, as a key does; held, it
@@ -584,7 +586,7 @@ function update(t) {
   if (travel && t >= travel.end) app.travel = null;
   // A fall shows where the hero fell until the dark is deepest, then where they wake (D-234)
   if (fall && t >= fall.mid && fall.from) { fall.from = null; snap(app.state.hero); foeShown = new Map(); if (fall.ends) { sound.ended(); screens.endJourney(); return; } sound.wake(); } // waking after a fall, or the run's end (D-833)
-  if (fall && t >= fall.end) app.fall = null;
+  if (fall && t >= fall.end) { app.fall = null; if (app.learnAfter) { app.learnAfter = null; app.walk = app.padDir = app.hold = app.queued = null; screens.show('ability'); } } // Leap's card, held over the fall (D-1033)
   if (app.cutscene && cutOver(app.cutscene, t)) app.cutscene = null; // the Lampeater's cutscene over: play again (D-957)
   const s = app.travel?.from || app.fall?.from || app.state;
   const arc = app.leapArc && s === app.state ? app.leapArc : null; // a leap glides at its own even pace (D-962)

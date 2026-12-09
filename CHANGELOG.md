@@ -24,6 +24,17 @@ Entry format:
 - Decisions: D-008. Questions closed: Q-001.
 ```
 
+## 0.3.470 (2026-12-09)
+- Fixed: when the blow that beats the Lampeater also brings a level,
+  its cutscene now ends on "Level 2. It fades. Something glows.", not
+  only the level's line.
+- Fixed: if poison takes your last heart on the step that picks up
+  Leap, Leap's card now waits until you wake from the fall, instead of
+  opening over it.
+- Checked, kept as meant: a save made during the Lampeater's end
+  cutscene doesn't play it again (D-1014).
+- Decisions: D-1033.
+
 ## 0.3.469 (2026-12-08)
 - The Lampeater's Bestiary page is done: under How to fight it, a new
   gold heading, Its trophy, says in grey where to make the Lampeater Jar
@@ -39,8 +50,3 @@ Entry format:
 - Fixed: the browser tab shows a small lit lantern, and old lines no
   longer stay in the page's hidden text after they fade.
 - Decisions: D-1031. Bugs fixed: B-015, B-018.
-
-## 0.3.467 (2026-12-08)
-- Nori's playtest is logged: four bugs found there to look into, among
-  them keys that stop working. Nothing in the game changed.
-- Decisions: D-1030.

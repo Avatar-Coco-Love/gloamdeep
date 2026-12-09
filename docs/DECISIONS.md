@@ -118,3 +118,15 @@ what; once the jar is made, in light words, "The Lampeater Jar, made.
 This page is done.", kept in the profile for good. Only a creature with
 a trophy shows the heading. Claude's calls (D-1026): the heading, the
 lines, making counted as an event, not after a dev jump.
+
+**D-1033 · 2026-12-09 · The three unconfirmed Lampeater bugs checked**
+(the owner's ask: check them and fix the real ones; D-1032's other
+offer) Checked with scripts and, for the card, in a browser. A level on
+the beating blow put the level's line over the Lampeater's end line,
+against D-1014: fixed, both on one line, as Leap's was (D-962). Poison
+taking the last heart on the step onto Leap's find opened its card over
+the fall: fixed, the card waits till the hero wakes. A save during the
+end cutscene never plays it again: meant, D-1014's own call, kept.
+Claude's calls (D-1026): the line "Level {n}. It fades. Something
+glows." ("It", as the full name doesn't fit the strip); the card after
+the fall rather than skipped.

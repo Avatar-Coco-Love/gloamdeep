@@ -84,3 +84,4 @@ line here (D-741). Each audit moves the lines into the right sections.
 - Drafts with pixel mock-ups and the build of their first step fit one conversation when the picks were all the recommended ones (D-1028).
 - A step already settled by the owner's picks was built while the owner was at work, with only Claude's small picks listed (D-1028).
 - Three helpers in parallel, each owning its own folders (keys, drawing, a read-only check), fixed a playtest's bugs while the owner was at work, and checked each note in a real browser first; two of four didn't happen there (D-1031).
+- Unconfirmed bug notes went quickest checked against the decisions first: one of three was a call already made (D-1014), so only two needed fixing (D-1033).
